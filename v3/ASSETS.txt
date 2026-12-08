@@ -1,0 +1,22 @@
+SNOWBALL FIGHT – ART MANIFEST (v3). Base URL: https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v3/
+All PNGs are transparent and already face the correct way. Never mirror, flip, tint or recolor them.
+Each set's frames share one scale: compute the scale from the set's idle frame (kid idle height = KID_H, boss idle height = 1.4 x KID_H) and use that SAME scale for every frame of the set. Anchor = bottom center (feet). No depth scaling.
+
+RED team (player, bottom-right, faces up-left): red_idle red_walk1 red_walk2 red_windup red_throw red_hit red_duck red_pack red_victory red_ko
+BLUE team (CPU, top-left, faces down-right): blue_idle blue_walk1 blue_walk2 blue_windup blue_throw blue_hit blue_duck blue_pack blue_victory blue_ko
+BOSS (blue team, levels 5 and 10): boss_idle boss_windup boss_throw boss_hit boss_ko
+Forts (64 logical px wide): fort_red fort_red_cracked fort_red_rubble fort_blue fort_blue_cracked fort_blue_rubble ; fx_pile = snowball pile decoration beside each fort
+FX: fx_snowball (ball, spin it) fx_power (aura drawn around a power-shot ball and around a fully charged kid) fx_splat (landing burst) fx_hit (impact burst on a body hit) fx_ground (ground mark, fades over 2 s) fx_frozen (ice cube overlay on a frozen kid) fx_heal (heal puff)
+Pickups: pk_ice (ice ball) pk_cocoa (hot cocoa)
+UI: ui_wind (wind arrow; rotate it to the wind direction)
+Background: bg_topdown.jpg (true top-down, cover-fit the stage)
+
+ANIMATION
+idle: red_idle / blue_idle with a 2px bob, 1.2 s loop, phase-offset per kid
+walk: alternate walk1/walk2 every 140 ms whenever a kid moves (dragging or AI walking)
+charge: windup frame, tiny shake that grows with power; at full power fx_power behind the kid
+throw: throw frame 250 ms with a small forward lunge, then idle
+hit: hit frame 400 ms with squash and stretch, then dazed (hit frame bobbing) or back to idle
+duck: duck frame; pack: pack frame with a small snow puff every 0.3 s
+ko: ko frame lying in the snow with a slow bob; stays until level end
+victory: surviving winners jump with the victory frame (0.5 s hop loop) on level clear / loss
