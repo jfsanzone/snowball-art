@@ -12,6 +12,7 @@ Required:
 - Remove double-tap packing entirely. Remove the "<150 ms tap = cancel" rule: a quick tap throws a short low-power ball (charge = max(charge, 1)) with the normal throw pose, whoosh and a small white ring pulse on the kid.
 - Release with 0 ammo: no throw, kid goes idle, the ammo pips flash and the empty cue shows (see 4).
 - Never set a held kid to packing; updateKid must not early-return for a held kid's packing/duck state.
+- On-screen controls must never cover a pressable kid. Measured at 844x390, the Pack snow / Duck buttons and the ammo chip cover the bottom-right of red's legal area (x>=540, y>=250 logical), so kids there can't be pressed. Fix: on resize, convert every HUD control's rect to logical px and treat it as a keep-out in redSpot (kids hold at its edge), or move the controls into the letterbox. Non-interactive HUD (boss bar, chips, hints) gets pointer-events:none.
 - Intentional lockouts: only the post-hit daze (0.3 s, see 3) and freeze; during both the kid can still be dragged, only charging/throwing is blocked, and the state is drawn on the kid (stars / ice overlay).
 
 === 2. MOVEMENT PRECISION ===
