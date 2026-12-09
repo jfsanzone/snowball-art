@@ -1,0 +1,1 @@
+{"_doc":"Depth-sorted scenery sprites. Each: id, file, x, y (foot point, stage px), ax, ay (anchor px inside the sprite; default bottom-centre), s (scale), r (kid collider radius at the foot, 0 = none), tint (true = apply the cool kid tint). No runtime shadows: shadows are baked into the art.","props":[]}
