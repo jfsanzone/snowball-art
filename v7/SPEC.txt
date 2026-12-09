@@ -1,0 +1,62 @@
+SNOWMERCY v2.3 SPEC (attached to the update prompt). Follow literally. Logical px = the 592x320 stage units used by the engine.
+
+=== 0. SCOPE ===
+Keep the CURRENT arena orientation, forts/walls, kid sprites, coordinates (G forts red (372,190) / blue (150,170), throw dirs red (-1,-0.5) blue (1,0.5)), levels and features. Do NOT re-orient the arena or redraw walls (new walls come later). Art base stays .../snowball-art/main/v5/ (redboss_*.png there were just replaced with branding's corrected frames: draw them as-is, no flip).
+
+=== 1. INPUT: every live red kid responds within one frame ===
+Root causes found in v2.2 (reproduced by scripted play, 12% of presses ignored): (a) pressing a kid with 0 ammo started packing and never grabbed it; (b) packing, ducked and toDuck kids ignored drags (updateKid returned before updateRed), and the throw pose ended in packing even while the kid was held; (c) a quick tap (<150 ms, no move) was thrown away; (d) a second tap within 320 ms ran packKid and cancelled the grab; (e) the dragged kid chased the pointer at max 320 px/s and was shoved by separate(), so it lagged up to 76 px and kept walking after the pointer stopped; (f) pointercancel ran the throw code.
+Required:
+- pickKid: radius = max(grabRadius 26, 30) CSS px / scale. Distance = from the pointer to the kid's vertical body segment (feet y up to y-kidH, boss x1.4), nearest kid wins, ties go to the front-most kid (larger y). Skip only knocked-out kids.
+- onPointerDown(e): ignore if another pointer already holds a kid. Always grab the picked kid (also when it has 0 ammo, is packing, ducked, toDuck, dazed or frozen). If it was packing/ducked/toDuck set it to idle at once. canvas.setPointerCapture(e.pointerId). Store grab {id, pid: e.pointerId, dropX, dropY, px, py, downAt}. Unlock audio here (see 9).
+- onPointerMove/onPointerUp: ignore events whose pointerId != grab.pid. pointercancel = release WITHOUT throwing.
+- Remove double-tap packing entirely. Remove the "<150 ms tap = cancel" rule: a quick tap throws a short low-power ball (charge = max(charge, 1)) with the normal throw pose, whoosh and a small white ring pulse on the kid.
+- Release with 0 ammo: no throw, kid goes idle, the ammo pips flash and the empty cue shows (see 4).
+- Never set a held kid to packing; updateKid must not early-return for a held kid's packing/duck state.
+- Intentional lockouts: only the post-hit daze (0.3 s, see 3) and freeze; during both the kid can still be dragged, only charging/throwing is blocked, and the state is drawn on the kid (stars / ice overlay).
+
+=== 2. MOVEMENT PRECISION ===
+On every pointermove (and every tick while held): kid.x,kid.y = redSpot(pointer - grab offset) DIRECTLY. No step cap (delete Math.min(s,320*t)), no easing, lerp, velocity, inertia or overshoot. Do not call separate() on the held kid. redSpot clamps to the legal area, so past an edge the kid holds at the edge and slides; it never snaps back. On release the kid stays exactly where it is. moving = moved this frame (reset every frame, also after release); walk frames advance only while moving; footprints use the real displacement. Charge keeps building while the kid is held and moved.
+Verified on a patched v2.2 bundle: drag error 0.0 px during drag, 0.0 px movement after the pointer stops (mouse + touch).
+
+=== 3. HITS ===
+Every hit (both teams) gives the kid immune = 1.0 s (balls pass through an immune kid). If the hit kid is held: release the grab without throwing (charge 0); the next press grabs it again immediately. Red daze after any hit = 0.3 s (power hits too; was 4.5 s), shown with dizzy stars; while dazed the kid can be dragged but not charge or throw. Keep the 0.4 s hit pose visual only (it never blocks input).
+
+=== 4. RELOAD / PACKING ===
+Red kids reload automatically ONLY while in cover (covered(kid), see 5) or ducked behind their wall, or anywhere once their own wall is rubble: when idle and not held and ammo < 3 they enter packing (pack pose + crunch sound "pack"), +1 ball every 0.6 s until full. Leaving cover or being pressed stops packing at once; packing never cancels or blocks a throw. Remove the "throw ended with 0 ammo -> packing" rule. Empty kid (0 ammo, not in cover): show a clear cue above it: a small snowball icon with a pulsing "0" / empty pips, plus a one-time hint "Out of snowballs: hide behind your wall to pack more". The pack button / R key keep working (manual pack anywhere).
+Blues keep their current packing.
+
+=== 5. WALL COVER ===
+Each fort's hit area is the visible wall, as a convex polygon in logical px relative to the fort anchor (measured from the fort art's opaque pixels, flag excluded):
+ red:  (-36.6,-4.4) (-33.8,-21.6) (30,-38) (35,-36) (36.2,-18.2) (34.3,-13) (-30.9,-0.2)
+ blue: (-31.7,-5.5) (-27.6,-25) (25,-40) (31,-38) (29.8,-17.8) (-25.5,-0.5)
+covered(kid) = own fort not rubble AND some point kid - s*d (s = 0..30 step 3, d = the ENEMY's normalized throw direction) lies inside the own wall polygon. I.e. feet on the wall or up to 30 px on the far side of it from the enemy.
+Ball flight: each frame test the segment from last frame's ball position to the new one at 8 sub-steps; if any sub-point is inside the TARGET team's wall polygon (wall not rubble) the ball hits the wall there: chipFort(team, big ? powerFortDamage : 1) (crack/collapse as designed), snow puff + small splat at that point, sound wall_hit (wall_crack / wall_collapse on stage change). The thrower's own wall is ignored (they lob over their own cover). In ballHits, if the kid is covered the ball hits the wall instead of the kid. Replace the old "only ducked with wallCover" rule. Power shots do NOT lob over walls: they are blocked like any ball but deal 6 wall damage (half a wall).
+Blue AI: never pick a throwing spot that is covered (blues step out of cover to throw, so the player can hit them); prefer red targets that are not covered; if every red is covered, target the nearest anyway (the balls wear the wall down). Blues hiding after a hit (toDuck) stay safe while covered.
+
+=== 6. ENEMY PRESSURE ===
+Root causes of low v2.2 pressure: aimSpot -> blueSpot home clamp (40 px leash) kept blues off the throwing line; 9 px arrival tolerance + separate() shoving the thrower; no wind compensation.
+- aimSpot: candidates o = 260..80 step 10 at target - (o, o/2) - drift(o)*K; skip off-stage, wrong side, covered spots; score = distance from the blue + 200 per other blue within 26 px; pick the lowest; NO home clamp (blueSpot(x,y,null)).
+- Arrival tolerance 3 px. A walking blue within 14 px of its destination is not separated.
+- Per level (index = level-1): cooldown base [2.5,2.3,2.2,1.9,1.7,1.5,1.4,1.3,1.2,1.1] + random 0-1.1 s; power jitter [1.5,1.4,1.3,1.2,1.2,1.1,1.0,0.9,0.8,0.7]; wind compensation K [0,0,0.7,0.75,0.8,0.85,0.9,0.92,0.95,1]; LATERAL aim error E [40,38,36,33,31,29,27,25,23,22] px: each blue throw adds a random sideways offset f in [-E,E] perpendicular to the throw (x -= 0.447 f, y += 0.894 f).
+Measured on the patched build, idle player: L1 lost in 27-38 s, L5 in 15-41 s (median ~25), L10 in 14-31 s (median ~19). Keep these tables; with 1 s immunity and wall cover these are the tuned values.
+
+=== 7. GROUNDING ===
+Delete the team-colour ground disc under kids. Contact shadow: soft ellipse centred (x+0.5, y-0.7), rx 5.5 (boss 7.5), ry 1.9, rgba(25,45,95,0.39), 0.8 px soft edge; AO core (x, y-0.4) rx 3.4 ry 1.0 rgba(20,38,85,0.45). After each kid draw a faint white snow lip over the soles at (x, y+0.2), rx 3.4 (boss 4.6), ry 0.6, alpha 0.37. Same idea for pickups and the snow pile.
+
+=== 8. POLISH + COPY ===
+- Win card: Score and Best tiles share one structure: icon_star + label + value, same heights, shared baselines, tabular-nums. Play again inset 16 px from the frame, radius = inner radius - padding (concentric). Lose card "Snowed under" uses the same structure.
+- Mute button 44x44 minimum at every size; mute defaults to OFF (sound on) on first visit.
+- How-to at 844x390: all tips readable: scroll area padding-bottom = sticky Got it row height + 8 px; no border/ghost tile above that row. How-to text must match the game: "Tap a kid to throw a quick snowball", "Hold to charge, drag to aim, let go to throw", "Hide behind your wall: balls hit the wall, and your kid packs new snowballs there", "Blues must step out to throw: catch them in the open", "Grab cocoa to heal, ice to freeze" (keep the existing 5-tip layout).
+- Pickup hints: show each hint only the first time that pickup actually appears in the current run (never before).
+
+=== 9. AUDIO (files only, no synthesis) ===
+Remove all oscillator/noise synthesised sounds. AUDIO_BASE = https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v6/audio/ (live now). Fetch AUDIO_BASE+"audio.json" at boot. Shape: {"sounds":{key:{"files":[base,...],"vol","loop","max","gap","pitchVar","dur":[...],"loopStart","loopEnd","m4aPad"}}}. Each base exists as .ogg and .m4a. Use .ogg; if decodeAudioData rejects an ogg (older iOS Safari) switch to .m4a for every sound. Several files = random variant, never the same twice in a row. Missing key or failed file = silent, never an error.
+Unlock: create ONE AudioContext lazily and call ctx.resume() inside the first pointerdown/touchend/keydown handler on the page (title Play button included; register these on window with {capture:true}, and keep retrying resume on later gestures while ctx.state !== "running"). On iOS also start a 1-sample silent buffer inside that same gesture. Start decoding all files right after unlock (music first); when "music" is decoded and the game screen is up, start it.
+Loops (music, music_boss, amb_wind): AudioBufferSourceNode loop=true. OGG: loopStart 0, loopEnd = buffer.duration. M4A: loopStart = m4aPad + lead, loopEnd = loopStart + json loopEnd, lead = 1024/sampleRate if buffer.length > round((loopEnd + 2*m4aPad)*sampleRate) + 512, else 0; start at offset loopStart. Never use an <audio> element.
+Music: "music" on title and normal levels; crossfade 0.6 s to "music_boss" on boss levels and back after. amb_wind volume 0.15 + 0.08*|wind level| (0 on no-wind levels). sting_win / sting_lose on the cards (duck music to 0.3 for 2 s).
+SFX keys: charge_tick (each power step, playbackRate 1+0.06*step), throw, power_release (max-power throw instead of throw), hit + oof_red/oof_blue (hit kid's team), miss_poof (ball lands without hitting), wall_hit, wall_crack, wall_collapse, pack (each ball packed), wind_gust (wind starts/changes), pickup, heal (cocoa), freeze (kid frozen), ko (regular KO), boss_enter, boss_ko, round_start (level start), ui_tap (every button).
+Graph: per-sound gain(vol) -> music bus 0.45 or sfx bus 0.9 -> master -> DynamicsCompressor(threshold -12, ratio 6) -> destination. Per key at most "max" voices (stop oldest) and one start per "gap" s; pitchVar = random playbackRate +- pitchVar.
+Mute: the existing button mutes music + SFX together (master ramp 50 ms), persisted in localStorage "snowmercy.muted" (absent = not muted), icon shows state.
+
+=== 10. QA HOOK (window.__snowballFight, keep existing fields) ===
+Add: grabId (held kid id or 0), hitLog (array of {t, team, id, covered}), wallBlocks (count of balls stopped by walls), audio {state: ctx.state, muted, decoded: [keys], playing: [keys]}, startLevel(n). Each red/blue entry keeps id, x, y (CSS px), lx, ly, state, hp, ammo and adds immune and covered. ?qa=1: hooks on, reds MORTAL, lose card shows. ?qa=god: reds immortal.
