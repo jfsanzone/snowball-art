@@ -1,0 +1,29 @@
+/* BRRRAWL button live-text recipe. Font: Fredoka 700 (fonts/Fredoka-Variable.ttf). */
+@font-face{font-family:"Fredoka";src:url("fonts/Fredoka-Variable.ttf") format("truetype");font-weight:300 700;font-display:block}
+
+/* Bubble label: white fill, ink outline OUTSIDE the glyph, soft ink drop. Use on yellow / ice / red / blue bodies. */
+.btn-label{
+  font:700 24px/1 "Fredoka",sans-serif;           /* size 24 on md buttons; 20 on chips; scale everything with em */
+  letter-spacing:.02em;
+  text-transform:uppercase;
+  color:#fff;
+  -webkit-text-stroke:.3em #0A1A3C;               /* 0.3em total; paint-order puts it behind the fill so net outline = .15em */
+  paint-order:stroke fill;
+  stroke-linejoin:round;
+  text-shadow:0 .09em 0 rgba(10,26,60,.35);
+  white-space:nowrap;pointer-events:none;
+}
+/* Dark label: for snow/white bodies and the BEST chip. Ink fill, white lip below. */
+.btn-label.dark{color:#0A1A3C;-webkit-text-stroke:0;text-shadow:0 .07em 0 rgba(255,255,255,.9)}
+/* Disabled: both styles */
+.btn[disabled] .btn-label,.btn.is-disabled .btn-label{color:#F7F9FC;-webkit-text-stroke-color:#55668F;text-shadow:0 .09em 0 rgba(85,102,143,.35)}
+.btn.is-disabled .btn-label.dark{color:#55668F;-webkit-text-stroke:0;text-shadow:0 .07em 0 rgba(255,255,255,.7)}
+
+/* 9-slice bodies. Use the @2x file and CSS pixels = pt. Width must be 132 + 36n (md) or 88 + 24n (chip); 'round' rescales slightly otherwise. */
+.btn{position:relative;box-sizing:border-box;height:86px;min-width:132px;border:solid transparent;border-width:42px 48px;background:none;padding:0;cursor:pointer;
+  border-image:var(--body) 84 96 fill / 42px 48px round;     /* slice is in image px: @2x = 84 96; @1x = 42 48; @3x = 126 144 */
+  -webkit-tap-highlight-color:transparent}
+.btn .btn-label{position:absolute;left:50%;top:calc(52px - 42px);transform:translate(-50%,-50%)}   /* centre 52pt from body top (inside the 42px border); 54 when pressed */
+.btn:active,.btn.is-pressed{border-image-source:var(--body-pressed)}
+.btn:active .btn-label,.btn.is-pressed .btn-label{top:calc(54px - 42px)}
+.btn-primary{--body:url(btn-primary-normal-body@2x.png);--body-pressed:url(btn-primary-pressed-body@2x.png)}

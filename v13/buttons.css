@@ -1,0 +1,47 @@
+/* BRRRAWL button kit (v12). Replaces v11 buttons.css. Art: branding kit in ui/ (9-slice bodies, icon buttons, pads). Append LAST. */
+:root{--k:1;--ui:"https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/";--ink:#0A1A3C}
+@media (orientation:landscape) and (max-height:520px){:root{--k:.75}}
+@media (orientation:portrait) and (max-width:520px){:root{--k:.8}}
+/* shared reset for every kit button */
+.card-pill,.hud-chip,.hud-mute,.pad-btn{border:0 solid transparent!important;border-radius:0!important;box-shadow:none!important;background:none!important;backdrop-filter:none!important;outline-offset:2px}
+.card-pill::before,.card-pill::after,.pad-btn::before,.pad-btn::after{content:none!important;display:none!important}
+/* md 9-slice body 132x86pt, insets 42 T/B, 48 L/R, label centre 52pt (54 pressed) */
+.card-pill{position:relative;box-sizing:border-box!important;height:calc(86px*var(--k))!important;min-height:0!important;min-width:calc(132px*var(--k));
+ padding:calc(18px*var(--k)) calc(40px*var(--k)) 0!important;
+ border-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-secondary-snow-normal-body@2x.png) 84 96 fill / calc(42px*var(--k)) calc(48px*var(--k)) round!important;
+ font:700 calc(24px*var(--k))/1 "Fredoka",var(--font-display),sans-serif!important;letter-spacing:.02em!important;text-transform:uppercase;white-space:nowrap;
+ color:var(--ink)!important;-webkit-text-stroke:0!important;text-shadow:0 .07em 0 rgba(255,255,255,.9)!important;transform:none!important;transition:none!important}
+.card-pill:active{padding-top:calc(22px*var(--k))!important;border-image-source:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-secondary-snow-pressed-body@2x.png)!important}
+.card-pill:disabled{border-image-source:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-secondary-snow-disabled-body@2x.png)!important;color:#55668F!important}
+.card-pill--sun{border-image-source:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-primary-normal-body@2x.png)!important;
+ color:#fff!important;-webkit-text-stroke:.3em var(--ink)!important;paint-order:stroke fill;text-shadow:0 .09em 0 rgba(10,26,60,.35)!important}
+.card-pill--sun:active{border-image-source:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-primary-pressed-body@2x.png)!important}
+.card-pill:focus-visible{outline:3px solid #1d8ffd}
+/* chip 9-slice 88x50pt, insets 25 T/B, 32 L/R, label centre 30pt. No cap clutter: chips are not buttons */
+.hud-chip,.hud-chip.hud-chip{box-sizing:border-box!important;height:calc(50px*var(--k))!important;min-width:calc(88px*var(--k));padding:calc(5px*var(--k)) calc(22px*var(--k)) 0!important;gap:calc(6px*var(--k))!important;justify-content:center;
+ border-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-chip-snow-normal-body@2x.png) 50 64 fill / calc(25px*var(--k)) calc(32px*var(--k)) round!important}
+.hud-chip__value{font:700 calc(20px*var(--k))/1 "Fredoka",var(--font-display),sans-serif!important;color:var(--ink)!important;text-shadow:0 .07em 0 rgba(255,255,255,.9)!important}
+.hud-chip__label{display:inline!important;font:700 calc(11px*var(--k))/1 "Fredoka",var(--font-display),sans-serif!important;letter-spacing:.08em;color:#55668F!important}
+.hud-chip__icon,.hud-chip img{width:calc(20px*var(--k))!important;height:calc(20px*var(--k))!important}
+/* icon button: mute. canvas 60x71pt, 48pt disc */
+.hud-mute,.hud-mute.hud-mute{width:calc(60px*var(--k))!important;height:calc(71px*var(--k))!important;min-width:44px;min-height:52px;
+ background:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-icon-sound-on-normal@2x.png) center/contain no-repeat!important}
+.hud-mute[aria-label="Unmute sound"]{background-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-icon-sound-off-normal@2x.png)!important}
+.hud-mute:active{background-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-icon-sound-on-pressed@2x.png)!important}
+.hud-mute[aria-label="Unmute sound"]:active{background-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-icon-sound-off-pressed@2x.png)!important}
+.hud-mute>*{visibility:hidden}
+/* pads: canvas 91x102pt, 64pt disc */
+.pad-tray{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:0!important;gap:calc(6px*var(--k))!important;border-radius:0!important}
+.pad-btn,.pad-btn.pad-btn{width:calc(91px*var(--k))!important;height:calc(102px*var(--k))!important;background:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-baked-pack-normal@2x.png) center/contain no-repeat!important;transform:none!important;opacity:1!important}
+.pad-btn>span:not(.pad-sweep){visibility:hidden}
+.pad-btn .pad-sweep{inset:calc(19px*var(--k)) calc(13.5px*var(--k)) calc(18.5px*var(--k))!important;border-radius:50%}
+.pad-btn:active:not(:disabled){background-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-baked-pack-pressed@2x.png)!important}
+.pad-btn:disabled{background-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-baked-pack-disabled@2x.png)!important}
+.pad-btn[data-pressed]{background-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-baked-duck-normal@2x.png)!important}
+.pad-btn[data-pressed]:active{background-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-baked-duck-pressed@2x.png)!important}
+.pad-btn[data-pressed]:disabled{background-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-baked-duck-disabled@2x.png)!important}
+.pad-btn[data-pressed="true"]{background-image:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-baked-duck-active@2x.png)!important;outline:none!important}
+/* PLAY: kit baked label (168x86pt), same height as the other md buttons */
+.play-btn{background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+.play-btn__art{content:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-baked-play-normal@2x.png);height:calc(86px*var(--k))!important;width:auto!important;max-width:none!important}
+.play-btn:active .play-btn__art{content:url(https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ui/btn-baked-play-pressed@2x.png)}
