@@ -1,0 +1,51 @@
+BRRRAWL v2.5.0 SPEC (v11). Preview only. Change ONLY what is listed. No new levels, no gameplay changes.
+
+1) ASSET BASE
+Change the art base URL from .../snowball-art/main/v10/ to
+https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v11/
+v11 has the same filenames as v10, plus the new Brrrawl logo.png (stacked, 1200x848) and icon.png, and these web files:
+favicon.ico, favicon-16.png, favicon-32.png, apple-touch-icon.png (180), icon-192.png, icon-512.png, maskable-icon-512.png, og-image.png (1200x630), ui_snowcap.png, buttons.css.
+Keep the same filenames and slots, so a later art drop needs no code change.
+
+2) RENAME TO BRRRAWL (three r's) EVERYWHERE
+- Name constant (currently var ie="Snowmercy") -> "Brrrawl". All copy that uses it (title screen, how-to card, about page, win/lose cards, SEO descriptions, aria labels) follows.
+- The text-fallback wordmark (shown when logo.png fails to load) shows BRRRAWL in capitals.
+- Anything else that says Snowmercy, SnowCraft or Pelt -> Brrrawl.
+- Keep localStorage keys unchanged (snowballfight.best.v1, snowmercy.muted, snowmercy.a2hs) so players keep their best score.
+index.html <head>:
+<title>BRRRAWL</title>
+<meta name="description" content="Brrrawl: a snowball fight. Hold a kid, drag to line up, let go to throw.">
+<meta name="theme-color" content="#1462CC">
+<meta name="apple-mobile-web-app-title" content="Brrrawl">  (keep apple-mobile-web-app-capable + black-translucent status bar)
+<link rel="icon" href="V11/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="V11/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="V11/favicon-16.png">
+<link rel="apple-touch-icon" href="V11/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brrrawl">
+<meta property="og:title" content="BRRRAWL">
+<meta property="og:description" content="A snowball fight. Hold a kid, drag to line up, let go to throw.">
+<meta property="og:image" content="V11/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BRRRAWL">
+<meta name="twitter:image" content="V11/og-image.png">
+(V11 = the full v11 base URL above. Remove any old Snowmercy title/og/twitter values. Make sure the runtime SEO helper doesn't set the title back to Snowmercy or Pelt: the document title must read BRRRAWL.)
+Web app manifest: name "Brrrawl", short_name "Brrrawl", description as above, display fullscreen, orientation landscape, theme_color #1462CC, background_color #DDEBFF, icons V11/icon-192.png (192, any), V11/icon-512.png (512, any), V11/maskable-icon-512.png (512, maskable).
+APP NAME: the platform-generated manifest and sign-in screens still say "Pelt", which comes from the Overskill app name. If you can, rename this Overskill app/project to "Brrrawl". If you can't, say so in your reply.
+
+3) BUTTONS: PLAY LOOK EVERYWHERE
+Fetch V11/buttons.css and append it VERBATIM at the very end of the global CSS (after every other rule, including the landscape max-height:520px overrides). Don't edit it. It restyles the existing classes:
+.card-pill (How to play, Got it, Play again, any other card button): chunky pill, 3.5px navy outline, glossy near-white fill, display font with white-outlined letters, snow cap (ui_snowcap.png, 3-slice).
+.card-pill--sun stays yellow, as the main action, with white letters outlined in navy like PLAY.
+.hud-chip (flag, star, Best chip): same look, no snow cap.
+.hud-mute: 44x44 round on every screen (this fixes the 36px mute on phones).
+.pad-btn (Pack/Duck): chunky round 54-60px with a small cap, on an outlined solid .pad-tray plate.
+Keep the PLAY image button (ui_play.png) as it is. Every button keeps a tap target of at least 44px. Nothing may overlap the HUD or the tray, and keep the data-keepout rects in sync with the new sizes.
+
+4) HOW-TO CARD: DESKTOP KEYS
+Add one line to the how-to card, shown only on desktop (@media (hover:hover) and (pointer:fine)):
+"On a computer: click a kid, then press D to duck or R to pack."
+Show D and R as small keycap chips (navy outline, near-white). The keys already work (onKey d/r). Don't change the logic.
+
+5) KEEP
+Everything from v2.4.0: phone camera, art, cover rules, red start spots, lane band, hidden remix badge, fullscreen on tap, iOS add-to-home hint. Zero console errors.
