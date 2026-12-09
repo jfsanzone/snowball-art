@@ -1,0 +1,363 @@
+{
+ "base_note": "Pick ogg if decodeAudioData succeeds, else m4a. files[] are base names without extension.",
+ "sounds": {
+  "music_boss": {
+   "files": [
+    "music_boss"
+   ],
+   "vol": 0.55,
+   "loop": true,
+   "dur": [
+    23.326
+   ],
+   "m4aPad": 0.25,
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0,
+   "loopStart": 0,
+   "loopEnd": 23.325669
+  },
+  "sting_lose": {
+   "files": [
+    "sting_lose"
+   ],
+   "vol": 0.6,
+   "loop": false,
+   "dur": [
+    2.6
+   ],
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0
+  },
+  "music": {
+   "files": [
+    "music"
+   ],
+   "vol": 0.5,
+   "loop": true,
+   "dur": [
+    25.099
+   ],
+   "m4aPad": 0.25,
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0,
+   "loopStart": 0,
+   "loopEnd": 25.099501
+  },
+  "sting_win": {
+   "files": [
+    "sting_win"
+   ],
+   "vol": 0.7,
+   "loop": false,
+   "dur": [
+    4.6
+   ],
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0
+  },
+  "amb_wind": {
+   "files": [
+    "amb_wind"
+   ],
+   "vol": 0.2,
+   "loop": true,
+   "dur": [
+    14.5
+   ],
+   "m4aPad": 0.25,
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0,
+   "loopStart": 0,
+   "loopEnd": 14.5
+  },
+  "boss_enter": {
+   "files": [
+    "boss_enter"
+   ],
+   "vol": 0.9,
+   "loop": false,
+   "dur": [
+    2.2
+   ],
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0
+  },
+  "boss_ko": {
+   "files": [
+    "boss_ko"
+   ],
+   "vol": 0.9,
+   "loop": false,
+   "dur": [
+    2.4
+   ],
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0
+  },
+  "charge_tick": {
+   "files": [
+    "charge_tick"
+   ],
+   "vol": 0.5,
+   "loop": false,
+   "dur": [
+    1.2
+   ],
+   "max": 1,
+   "gap": 0.05,
+   "pitchVar": 0
+  },
+  "freeze": {
+   "files": [
+    "freeze"
+   ],
+   "vol": 0.7,
+   "loop": false,
+   "dur": [
+    0.9
+   ],
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0
+  },
+  "heal": {
+   "files": [
+    "heal"
+   ],
+   "vol": 0.5,
+   "loop": false,
+   "dur": [
+    1.0
+   ],
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0
+  },
+  "hit": {
+   "files": [
+    "hit_1",
+    "hit_2",
+    "hit_3"
+   ],
+   "vol": 0.8,
+   "loop": false,
+   "dur": [
+    0.32,
+    0.32,
+    0.32
+   ],
+   "max": 3,
+   "gap": 0.03,
+   "pitchVar": 0.05
+  },
+  "wall_hit": {
+   "files": [
+    "wall_hit_1",
+    "wall_hit_2",
+    "wall_hit_3"
+   ],
+   "vol": 0.8,
+   "loop": false,
+   "dur": [
+    0.268,
+    0.27,
+    0.27
+   ],
+   "max": 3,
+   "gap": 0.04,
+   "pitchVar": 0.05
+  },
+  "ko": {
+   "files": [
+    "ko"
+   ],
+   "vol": 0.8,
+   "loop": false,
+   "dur": [
+    0.9
+   ],
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0
+  },
+  "oof_blue": {
+   "files": [
+    "oof_blue_1",
+    "oof_blue_2"
+   ],
+   "vol": 0.7,
+   "loop": false,
+   "dur": [
+    0.32,
+    0.35
+   ],
+   "max": 2,
+   "gap": 0.08,
+   "pitchVar": 0.05
+  },
+  "oof_red": {
+   "files": [
+    "oof_red_1",
+    "oof_red_2"
+   ],
+   "vol": 0.7,
+   "loop": false,
+   "dur": [
+    0.32,
+    0.35
+   ],
+   "max": 2,
+   "gap": 0.08,
+   "pitchVar": 0.05
+  },
+  "pack": {
+   "files": [
+    "pack_1",
+    "pack_2"
+   ],
+   "vol": 0.6,
+   "loop": false,
+   "dur": [
+    0.38,
+    0.429
+   ],
+   "max": 2,
+   "gap": 0.06,
+   "pitchVar": 0.04
+  },
+  "pickup": {
+   "files": [
+    "pickup"
+   ],
+   "vol": 0.6,
+   "loop": false,
+   "dur": [
+    0.6
+   ],
+   "max": 2,
+   "gap": 0.05,
+   "pitchVar": 0
+  },
+  "power_release": {
+   "files": [
+    "power_release"
+   ],
+   "vol": 0.8,
+   "loop": false,
+   "dur": [
+    0.7
+   ],
+   "max": 2,
+   "gap": 0.05,
+   "pitchVar": 0.03
+  },
+  "round_start": {
+   "files": [
+    "round_start"
+   ],
+   "vol": 0.8,
+   "loop": false,
+   "dur": [
+    1.7
+   ],
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0
+  },
+  "miss_poof": {
+   "files": [
+    "miss_poof_1",
+    "miss_poof_2"
+   ],
+   "vol": 0.6,
+   "loop": false,
+   "dur": [
+    0.45,
+    0.45
+   ],
+   "max": 3,
+   "gap": 0.04,
+   "pitchVar": 0.06
+  },
+  "throw": {
+   "files": [
+    "throw_1",
+    "throw_2",
+    "throw_3"
+   ],
+   "vol": 0.6,
+   "loop": false,
+   "dur": [
+    0.298,
+    0.326,
+    0.357
+   ],
+   "max": 3,
+   "gap": 0.04,
+   "pitchVar": 0.05
+  },
+  "ui_tap": {
+   "files": [
+    "ui_tap"
+   ],
+   "vol": 0.5,
+   "loop": false,
+   "dur": [
+    0.1
+   ],
+   "max": 2,
+   "gap": 0.05,
+   "pitchVar": 0
+  },
+  "wall_collapse": {
+   "files": [
+    "wall_collapse"
+   ],
+   "vol": 0.9,
+   "loop": false,
+   "dur": [
+    1.42
+   ],
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0
+  },
+  "wall_crack": {
+   "files": [
+    "wall_crack_1",
+    "wall_crack_2"
+   ],
+   "vol": 0.7,
+   "loop": false,
+   "dur": [
+    0.229,
+    0.288
+   ],
+   "max": 2,
+   "gap": 0.1,
+   "pitchVar": 0.04
+  },
+  "wind_gust": {
+   "files": [
+    "wind_gust_1",
+    "wind_gust_2"
+   ],
+   "vol": 0.4,
+   "loop": false,
+   "dur": [
+    1.54,
+    1.909
+   ],
+   "max": 1,
+   "gap": 0.25,
+   "pitchVar": 0
+  }
+ }
+}
