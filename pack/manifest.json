@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 11:24:34",
+ "generated": "2026-12-09 16:10:05",
  "base": "{{PACK_BASE}}/",
  "sizing": {
   "scale": 1.0,
@@ -23,11 +23,11 @@
   "kid_canvas_logical": 41.05
  },
  "totals_bytes": {
-  "phone_tier0": 152493,
-  "phone_tier0_art": 152493,
+  "phone_tier0": 146269,
+  "phone_tier0_art": 146269,
   "phone_tier0_audio": 0,
-  "phone_tier1": 954340,
-  "phone_tier1_art": 388306,
+  "phone_tier1": 954354,
+  "phone_tier1_art": 388320,
   "phone_tier1_audio": 566034,
   "phone_tier2": 519067,
   "phone_tier2_art": 139089,
@@ -35,11 +35,11 @@
   "phone_tieralt": 181033,
   "phone_tieralt_art": 181033,
   "phone_tieralt_audio": 0,
-  "desktop_tier0": 174771,
-  "desktop_tier0_art": 174771,
+  "desktop_tier0": 168547,
+  "desktop_tier0_art": 168547,
   "desktop_tier0_audio": 0,
-  "desktop_tier1": 969806,
-  "desktop_tier1_art": 403772,
+  "desktop_tier1": 969820,
+  "desktop_tier1_art": 403786,
   "desktop_tier1_audio": 566034,
   "desktop_tier2": 519067,
   "desktop_tier2_art": 139089,
@@ -49,7 +49,7 @@
   "desktop_tieralt_audio": 0,
   "mp3_fallback_tier1": 654084,
   "mp3_fallback_tier2": 368484,
-  "avif_saving_tier0": 11609
+  "avif_saving_tier0": 20480
  },
  "old": {
   "images_bytes": 3799194,
@@ -102,13 +102,13 @@
    },
    {
     "path": "img/logo.webp",
-    "bytes": 67212,
+    "bytes": 60968,
     "kind": "logo",
     "fmt": "webp"
    },
    {
     "path": "img/logo.avif",
-    "bytes": 55757,
+    "bytes": 40642,
     "kind": "logo-alt",
     "fmt": "avif"
    },
@@ -142,7 +142,7 @@
    },
    {
     "path": "fonts/nunito-latin.woff2",
-    "bytes": 19260,
+    "bytes": 19280,
     "kind": "font"
    },
    {
@@ -236,7 +236,7 @@
    },
    {
     "path": "img/ui_panel.webp",
-    "bytes": 14918,
+    "bytes": 14932,
     "kind": "ui",
     "fmt": "webp"
    },
@@ -1525,7 +1525,7 @@
    },
    {
     "path": "compat/ui_panel.webp",
-    "bytes": 14918,
+    "bytes": 14932,
     "kind": "compat"
    },
    {
@@ -1540,7 +1540,7 @@
    },
    {
     "path": "compat/logo.webp",
-    "bytes": 81130,
+    "bytes": 74522,
     "kind": "compat"
    },
    {
@@ -2722,17 +2722,17 @@
   "atlas forts: 6 frames {'w': 630, 'h': 561} 70 KB",
   "atlas fx+icons: 22 frames {'w': 304, 'h': 356} 37 KB",
   "atlas props: 25 frames {'w': 1186, 'h': 1745} 10 KB json, 157 KB img",
-  "sprites done in 24.6s",
+  "sprites done in 24.0s",
   "bg bg_menu 1600x900 <- snowmercy/bg/snowmercy-menu-bg-2560x1440.png: webp 44KB avif 45KB jpg 70KB",
   "bg bg_menu_phone 1400x646 <- web-pack/.menu_phone_crop.png: webp 22KB avif 22KB jpg 35KB",
   "bg bg_arena 1776x960 <- snowmercy/bg/snowmercy-arena-topdown-2368x1280.png: webp 58KB avif 50KB jpg 79KB",
   "bg bg_arena_mobile 1862x860 <- snowmercy/bg/snowmercy-arena-mobile-2532x1170.png: webp 43KB avif 36KB jpg 58KB",
   "bg bg_arena_ground 1776x960 <- snowmercy/bg/snowmercy-arena-ground-2368x1280.png: webp 14KB avif 10KB jpg 24KB",
   "bg bg_arena_ground_mobile 1862x860 <- snowmercy/bg/snowmercy-arena-ground-mobile-2532x1170.png: webp 11KB avif 7KB jpg 19KB",
-  "logo 946x397: webp 65KB avif 54KB (was logo.png 952 KB)",
-  "compat per-file webp: 105 files 588 KB",
+  "logo 946x398: webp 59KB avif 39KB (was logo.png 952 KB)",
+  "compat per-file webp: 105 files 581 KB",
   "ui kit: 134 webp files 1272 KB (png: 3337 KB)",
-  "fonts: {'nunito-latin.woff2': 19260, 'fredoka-latin.woff2': 18128}",
+  "fonts: {'nunito-latin.woff2': 19280, 'fredoka-latin.woff2': 18128}",
   "audio files: {'music': (317191, 301868), 'music_boss': (283996, 280556), 'sting_win': (57905, 55916), 'sting_lose': (38077, 32012), 'amb_wind': (81254, 116588), 'sfx_sprite': (167589, 235628)}",
   "decoded durations: {'music.ogg': 25.106, 'music.mp3': 25.128, 'music_boss.ogg': 23.332, 'music_boss.mp3': 23.352, 'amb_wind.ogg': 14.507, 'amb_wind.mp3': 14.544, 'sting_win.ogg': 4.606, 'sting_win.mp3': 4.632, 'sting_lose.ogg': 2.607, 'sting_lose.mp3': 2.64, 'sfx.ogg': 29.388, 'sfx.mp3': 29.424}"
  ]
