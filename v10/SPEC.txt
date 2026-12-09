@@ -1,0 +1,48 @@
+SNOWMERCY v2.4.0 MOBILE + ART SPEC (attached). Applies to v2.3.2 code. Every item was tested on a patched copy of the v2.3.2 bundle with the v10 art; follow literally; change nothing else (no AI, aim, tables, audio, levels).
+
+=== 1. PHONE-LANDSCAPE CAMERA (engine.resize) ===
+Today scale = min(cssW/592, cssH/320): the whole arena letterboxed. Add a camera crop on phone landscape (cssW>cssH and min(cssW,cssH)<=520), matching the new art crop (logical x 38..592, y 4..260 = 554x256). In resize() replace the scale/offX/offY lines by this.camera() (then mapKeepouts as before):
+  camera(){ const w=this.cssW,h=this.cssH,b=Math.min(w/592,h/320); this.view=null;
+    if (w>h && Math.min(w,h)<=520){ const S=Math.min(w/554,h/256);
+      if (S>b*1.05){ const vw=w/S, vh=h/S, cx=clamp(315, vw/2, 592-vw/2), cy=clamp(132, vh/2, 320-vh/2);
+        this.scale=S; this.offX=w/2-cx*S; this.offY=h/2-cy*S; this.view={x0:cx-vw/2,y0:cy-vh/2,x1:cx+vw/2,y1:cy+vh/2}; return; } }
+    this.scale=b; this.offX=(w-592*b)/2; this.offY=(h-320*b)/2; }
+844x390 -> scale 1.52 (kid 39.6 pt), 932x430 -> 1.68, 667x375 -> 1.20. Desktop, tablets and portrait keep the full arena. World size, ranges and physics are NOT changed: only a camera. The canvas fills the viewport (fixed inset-0, use 100dvh); keep it.
+Background: when view lies inside x 37.5..592.5, y 3.5..260.5 draw bg_arena_mobile.jpg (2532x1170) into that logical rect: ctx.drawImage(img,0,0,img.width,img.height, offX+38*s, offY+4*s, 554*s, 256*s); otherwise draw bg_arena.jpg as before. Add key bg_arena_mobile:"bg_arena_mobile.jpg".
+
+=== 2. KEEP EVERYTHING INSIDE THE VIEW (phone camera only; view==null means no-op) ===
+clampToView(x,y) = {x: clamp(x, view.x0+14, view.x1-14), y: clamp(y, view.y0+40, view.y1-10)}; outOfView(x,y) is its inverse test.
+ a) blueSpot(): clamp its result with clampToView (skip the spawn-edge early return).
+ b) redSpot(): clamp its result, then re-apply x >= 2*(320-y)+7.
+ c) the blue strike-spot candidate filter in commitStrike and aimSpot: also reject outOfView(spot).
+ d) spawnPickup(): clamp the pickup position.
+ e) blue home spots (kt[] incl. the boss home, which clears the HUD because y>=48 after the remap): remap into the view: x'=view.x0+14+(x-60)/280*(view.x1-view.x0-28), y'=view.y0+44+(y-30)/220*(view.y1-view.y0-60), then blueSpot(x',y'). Blues still walk in from outside the view.
+
+=== 3. HUD PILLS + MUTE (quieter, smaller on phone landscape) ===
+@media (orientation:landscape) and (max-height:520px): .hud-chip height 28px, padding 0 8px, border 1.5px solid rgba(26,43,92,.2), radius 12px, shadow 0 1px 6px rgba(26,43,92,.14), background rgba(247,249,252,.86) + backdrop-filter blur(6px), label hidden, value 14px, icon 16px. Mute button 36x36 with the same border/shadow/background, icon 20px. Boss chip: same border/shadow/background, padding 3px 8px. No heavy dark outlines, no hard drop shadow.
+
+=== 4. PACK / DUCK (one quiet matching pair on a solid plate, thumb zone) ===
+Wrap in a tray (class pad-tray on the existing bottom-right container): right = max(safe-area-inset-right,14px), bottom = max(safe-area-inset-bottom,12px), padding 8px 10px, gap 10px, radius 30px, background rgba(247,249,252,.8) + blur(8px), shadow 0 2px 12px rgba(26,43,92,.16). Both buttons identical: 56x56 circle (>=44px hit target, tray radius = button radius + padding so corners are concentric), background #fff, NO border, shadow 0 1px 4px rgba(26,43,92,.2) + inset 0 0 0 1px rgba(26,43,92,.08), ink icon/label (#1A2B5C), disabled opacity .45, pressed scale .95. Remove the yellow Duck (.pad-btn--sun look) and any green. Keep data-keepout on both buttons.
+
+=== 5. FULLSCREEN ON TAP-TO-START ===
+In the tap-to-start handler (before the portrait check): if document.documentElement.requestFullscreen exists, not already fullscreen, and location.search does not contain "qa=": requestFullscreen({navigationUI:"hide"}).catch(()=>{}) then try screen.orientation.lock("landscape") (ignore errors). Silent no-op where unsupported (iOS Safari).
+
+=== 6. iOS: ADD TO HOME SCREEN ===
+ a) index.html: keep apple-mobile-web-app-capable=yes; set apple-mobile-web-app-status-bar-style=black-translucent; viewport already has viewport-fit=cover (HUD already pads with env(safe-area-inset-*)).
+ b) manifest.webmanifest: name and short_name "Snowmercy" (currently "Pelt"), display "fullscreen", orientation "landscape", background_color/theme_color #DDEBFF, icons 192 and 512 from https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v10/icon-192.png and v10/icon-512.png (purpose any).
+ c) Start screen only: on iOS Safari (iPhone/iPad UA, or MacIntel with touch) when not standalone (navigator.standalone!==true and not display-mode:standalone) and localStorage "snowmercy.a2hs" is unset, show a small dismissible chip under the Play button: "Add to Home Screen for full screen" with a 44px close button; closing sets localStorage "snowmercy.a2hs"="1". Never shown in-game, on Android or desktop. Quiet style like item 3.
+
+=== 7. ART v10 (branding; folder .../snowball-art/main/v10/, same file names as v5, audio stays v6/audio) ===
+Change ue to .../main/v10/. v10/geometry.json has the numbers below. New: red/blue kids and bosses (240x240, feet at (120,236)), forts (448x274, anchor (224,232), 3/4 chunky walls), arena (no loose decorative snowballs, trees/fence framed), phone arena crop, pile and frozen overlays resampled to the 240 canvas.
+ a) ae = {canvas:240, anchorX:120, anchorY:236, redFigure:152, blueFigure:152}  (ONE draw scale kidH/152 = 0.171 for every kid and boss, no per-team factor). Pe = {w:448,h:274,anchorX:224,anchorY:232}. Ka = kidH/152*1.3 (walls drawn 1.3x so they are about 3 kids long; Fe = Pe*Ka).
+ b) drawFort: delete the code-drawn contact ellipse and base-snow blend (both baked into the art now). Keep kid contact shadows. Pile x offset stays +-Fe.w*0.56.
+ c) Wall cover polygons Za, relative to the fort anchor, logical px (re-traced from the new art; cover, inWall and ball blocking all use them, rule unchanged):
+    red:  (-42.7,-4.3) (-32.2,-24.9) (-21.8,-26.7) (-11.3,-29.4) (-0.9,-31.8) (9.6,-34.2) (20.0,-36.9) (30.5,-34.2) (40.9,-18.1) (40.9,-6.5) (-42.7,6.8)
+    blue: (-42.7,-4.2) (-32.3,-24.9) (-21.9,-26.7) (-11.5,-29.4) (-1.1,-31.8) (9.3,-34.1) (19.7,-36.9) (30.1,-35.5) (40.5,-17.6) (40.5,-6.4) (-42.7,6.8)
+ d) Hide slots (3 per wall, nearest free slot is chosen when a kid ducks/hides; no two kids share one): red stand/duck [(-18.7,6.7),(0,3.8),(18.7,0.9)]; blue duck [(-18.7,-2.2),(0,-5.3),(18.7,-8.4)]. Replace Xa and hideSpot(team,kid) accordingly. Draw order unchanged: red kids at the wall draw over it (sort key anchor.y-30), blue kids under it (key anchor.y).
+ e) Lane: before the decals draw a faint trampled-snow band: translate(261,180), rotate(-24deg), fillRect(-330,-31,660,62) with a vertical gradient rgba(120,150,205,0)->0.11->0 .
+ f) The platform "Remix on Overskill" badge shows as a black circle bottom-left: add CSS .overskill-remix-badge{display:none!important}.
+ g) Do NOT use the yellow Duck / heavy-outline pill images from branding ui/; keep the quiet CSS pair of items 3-4.
+
+=== 8. QA HOOK ===
+Keep window.__snowballFight; add view (null or {x0,y0,x1,y1}).
