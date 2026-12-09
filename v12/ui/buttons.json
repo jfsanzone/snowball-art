@@ -1,0 +1,3084 @@
+{
+ "project": "Brrrawl",
+ "reference": "ui/ui-play-button.png",
+ "units": "pt = CSS px; @Nx files are N px per pt",
+ "inset_notes": "Vertical stretch unsupported: the middle row is only 2 pt. Cap lattice is periodic; use border-image-repeat:round or tile the middle slice.",
+ "nine_slice": {
+  "md": {
+   "pt": {
+    "L": 48,
+    "R": 48,
+    "T": 42,
+    "B": 42
+   },
+   "tile_pt": 36,
+   "size_pt": [
+    132,
+    86
+   ],
+   "valid_widths_pt": "132+36n",
+   "label_cy_pt": {
+    "normal": 52,
+    "pressed": 54
+   },
+   "label_size_pt": 24,
+   "px": {
+    "1": {
+     "L": 48,
+     "R": 48,
+     "T": 42,
+     "B": 42
+    },
+    "2": {
+     "L": 96,
+     "R": 96,
+     "T": 84,
+     "B": 84
+    },
+    "3": {
+     "L": 144,
+     "R": 144,
+     "T": 126,
+     "B": 126
+    }
+   },
+   "border_image_slice": {
+    "1x": "42 48",
+    "2x": "84 96",
+    "3x": "126 144"
+   }
+  },
+  "chip": {
+   "pt": {
+    "L": 32,
+    "R": 32,
+    "T": 25,
+    "B": 25
+   },
+   "tile_pt": 24,
+   "size_pt": [
+    88,
+    50
+   ],
+   "valid_widths_pt": "88+24n",
+   "label_cy_pt": {
+    "normal": 30,
+    "pressed": 31
+   },
+   "label_size_pt": 20,
+   "px": {
+    "1": {
+     "L": 32,
+     "R": 32,
+     "T": 25,
+     "B": 25
+    },
+    "2": {
+     "L": 64,
+     "R": 64,
+     "T": 50,
+     "B": 50
+    },
+    "3": {
+     "L": 96,
+     "R": 96,
+     "T": 75,
+     "B": 75
+    }
+   },
+   "border_image_slice": {
+    "1x": "25 32",
+    "2x": "50 64",
+    "3x": "75 96"
+   }
+  }
+ },
+ "palette": {
+  "ink": "#0A1A3C",
+  "red": "#DE1D26",
+  "blue": "#1462CC",
+  "ice": "#1D8FFD",
+  "yellow": "#FDD203",
+  "snow": "#F7F9FC"
+ },
+ "text": {
+  "font": "Fredoka 700",
+  "css": "text-recipe.css",
+  "canvas": "text-recipe.js"
+ },
+ "files": [
+  {
+   "file": "btn-primary-normal-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "primary",
+   "state": "normal"
+  },
+  {
+   "file": "btn-primary-normal-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "primary",
+   "state": "normal"
+  },
+  {
+   "file": "btn-primary-normal-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "primary",
+   "state": "normal"
+  },
+  {
+   "file": "btn-primary-pressed-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "primary",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-primary-pressed-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "primary",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-primary-pressed-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "primary",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-primary-disabled-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "primary",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-primary-disabled-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "primary",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-primary-disabled-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "primary",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-secondary-ice-normal-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-ice",
+   "state": "normal"
+  },
+  {
+   "file": "btn-secondary-ice-normal-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-ice",
+   "state": "normal"
+  },
+  {
+   "file": "btn-secondary-ice-normal-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-ice",
+   "state": "normal"
+  },
+  {
+   "file": "btn-secondary-ice-pressed-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-ice",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-secondary-ice-pressed-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-ice",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-secondary-ice-pressed-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-ice",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-secondary-ice-disabled-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-ice",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-secondary-ice-disabled-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-ice",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-secondary-ice-disabled-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-ice",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-secondary-snow-normal-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-snow",
+   "state": "normal"
+  },
+  {
+   "file": "btn-secondary-snow-normal-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-snow",
+   "state": "normal"
+  },
+  {
+   "file": "btn-secondary-snow-normal-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-snow",
+   "state": "normal"
+  },
+  {
+   "file": "btn-secondary-snow-pressed-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-snow",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-secondary-snow-pressed-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-snow",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-secondary-snow-pressed-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-snow",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-secondary-snow-disabled-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-snow",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-secondary-snow-disabled-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-snow",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-secondary-snow-disabled-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "secondary-snow",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-red-normal-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "red",
+   "state": "normal"
+  },
+  {
+   "file": "btn-red-normal-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "red",
+   "state": "normal"
+  },
+  {
+   "file": "btn-red-normal-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "red",
+   "state": "normal"
+  },
+  {
+   "file": "btn-red-pressed-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "red",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-red-pressed-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "red",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-red-pressed-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "red",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-red-disabled-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "red",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-red-disabled-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "red",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-red-disabled-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "red",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-blue-normal-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "blue",
+   "state": "normal"
+  },
+  {
+   "file": "btn-blue-normal-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "blue",
+   "state": "normal"
+  },
+  {
+   "file": "btn-blue-normal-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "blue",
+   "state": "normal"
+  },
+  {
+   "file": "btn-blue-pressed-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "blue",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-blue-pressed-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "blue",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-blue-pressed-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "blue",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-blue-disabled-body@1x.png",
+   "scale": 1,
+   "w": 132,
+   "h": 86,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "blue",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-blue-disabled-body@2x.png",
+   "scale": 2,
+   "w": 264,
+   "h": 172,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "blue",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-blue-disabled-body@3x.png",
+   "scale": 3,
+   "w": 396,
+   "h": 258,
+   "size_pt": [
+    132,
+    86
+   ],
+   "kind": "body-9slice",
+   "variant": "blue",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-chip-snow-normal-body@1x.png",
+   "scale": 1,
+   "w": 88,
+   "h": 50,
+   "size_pt": [
+    88,
+    50
+   ],
+   "kind": "chip-body-9slice",
+   "variant": "chip-snow",
+   "state": "normal"
+  },
+  {
+   "file": "btn-chip-snow-normal-body@2x.png",
+   "scale": 2,
+   "w": 176,
+   "h": 100,
+   "size_pt": [
+    88,
+    50
+   ],
+   "kind": "chip-body-9slice",
+   "variant": "chip-snow",
+   "state": "normal"
+  },
+  {
+   "file": "btn-chip-snow-normal-body@3x.png",
+   "scale": 3,
+   "w": 264,
+   "h": 150,
+   "size_pt": [
+    88,
+    50
+   ],
+   "kind": "chip-body-9slice",
+   "variant": "chip-snow",
+   "state": "normal"
+  },
+  {
+   "file": "btn-chip-snow-pressed-body@1x.png",
+   "scale": 1,
+   "w": 88,
+   "h": 50,
+   "size_pt": [
+    88,
+    50
+   ],
+   "kind": "chip-body-9slice",
+   "variant": "chip-snow",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-chip-snow-pressed-body@2x.png",
+   "scale": 2,
+   "w": 176,
+   "h": 100,
+   "size_pt": [
+    88,
+    50
+   ],
+   "kind": "chip-body-9slice",
+   "variant": "chip-snow",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-chip-snow-pressed-body@3x.png",
+   "scale": 3,
+   "w": 264,
+   "h": 150,
+   "size_pt": [
+    88,
+    50
+   ],
+   "kind": "chip-body-9slice",
+   "variant": "chip-snow",
+   "state": "pressed"
+  },
+  {
+   "file": "btn-chip-snow-disabled-body@1x.png",
+   "scale": 1,
+   "w": 88,
+   "h": 50,
+   "size_pt": [
+    88,
+    50
+   ],
+   "kind": "chip-body-9slice",
+   "variant": "chip-snow",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-chip-snow-disabled-body@2x.png",
+   "scale": 2,
+   "w": 176,
+   "h": 100,
+   "size_pt": [
+    88,
+    50
+   ],
+   "kind": "chip-body-9slice",
+   "variant": "chip-snow",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-chip-snow-disabled-body@3x.png",
+   "scale": 3,
+   "w": 264,
+   "h": 150,
+   "size_pt": [
+    88,
+    50
+   ],
+   "kind": "chip-body-9slice",
+   "variant": "chip-snow",
+   "state": "disabled"
+  },
+  {
+   "file": "btn-baked-play-normal@1x.png",
+   "scale": 1,
+   "w": 168,
+   "h": 86,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-play-normal@2x.png",
+   "scale": 2,
+   "w": 336,
+   "h": 172,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-play-normal@3x.png",
+   "scale": 3,
+   "w": 504,
+   "h": 258,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-play-pressed@1x.png",
+   "scale": 1,
+   "w": 168,
+   "h": 86,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-play-pressed@2x.png",
+   "scale": 2,
+   "w": 336,
+   "h": 172,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-play-pressed@3x.png",
+   "scale": 3,
+   "w": 504,
+   "h": 258,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-play-disabled@1x.png",
+   "scale": 1,
+   "w": 168,
+   "h": 86,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-play-disabled@2x.png",
+   "scale": 2,
+   "w": 336,
+   "h": 172,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-play-disabled@3x.png",
+   "scale": 3,
+   "w": 504,
+   "h": 258,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-how-to-play-normal@1x.png",
+   "scale": 1,
+   "w": 204,
+   "h": 86,
+   "size_pt": [
+    204,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "HOW TO PLAY",
+   "variant": "secondary-ice",
+   "state": "normal",
+   "tiles": 3
+  },
+  {
+   "file": "btn-baked-how-to-play-normal@2x.png",
+   "scale": 2,
+   "w": 408,
+   "h": 172,
+   "size_pt": [
+    204,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "HOW TO PLAY",
+   "variant": "secondary-ice",
+   "state": "normal",
+   "tiles": 3
+  },
+  {
+   "file": "btn-baked-how-to-play-normal@3x.png",
+   "scale": 3,
+   "w": 612,
+   "h": 258,
+   "size_pt": [
+    204,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "HOW TO PLAY",
+   "variant": "secondary-ice",
+   "state": "normal",
+   "tiles": 3
+  },
+  {
+   "file": "btn-baked-how-to-play-pressed@1x.png",
+   "scale": 1,
+   "w": 204,
+   "h": 86,
+   "size_pt": [
+    204,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "HOW TO PLAY",
+   "variant": "secondary-ice",
+   "state": "pressed",
+   "tiles": 3
+  },
+  {
+   "file": "btn-baked-how-to-play-pressed@2x.png",
+   "scale": 2,
+   "w": 408,
+   "h": 172,
+   "size_pt": [
+    204,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "HOW TO PLAY",
+   "variant": "secondary-ice",
+   "state": "pressed",
+   "tiles": 3
+  },
+  {
+   "file": "btn-baked-how-to-play-pressed@3x.png",
+   "scale": 3,
+   "w": 612,
+   "h": 258,
+   "size_pt": [
+    204,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "HOW TO PLAY",
+   "variant": "secondary-ice",
+   "state": "pressed",
+   "tiles": 3
+  },
+  {
+   "file": "btn-baked-how-to-play-disabled@1x.png",
+   "scale": 1,
+   "w": 204,
+   "h": 86,
+   "size_pt": [
+    204,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "HOW TO PLAY",
+   "variant": "secondary-ice",
+   "state": "disabled",
+   "tiles": 3
+  },
+  {
+   "file": "btn-baked-how-to-play-disabled@2x.png",
+   "scale": 2,
+   "w": 408,
+   "h": 172,
+   "size_pt": [
+    204,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "HOW TO PLAY",
+   "variant": "secondary-ice",
+   "state": "disabled",
+   "tiles": 3
+  },
+  {
+   "file": "btn-baked-how-to-play-disabled@3x.png",
+   "scale": 3,
+   "w": 612,
+   "h": 258,
+   "size_pt": [
+    204,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "HOW TO PLAY",
+   "variant": "secondary-ice",
+   "state": "disabled",
+   "tiles": 3
+  },
+  {
+   "file": "btn-baked-play-again-normal@1x.png",
+   "scale": 1,
+   "w": 240,
+   "h": 86,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY AGAIN",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-play-again-normal@2x.png",
+   "scale": 2,
+   "w": 480,
+   "h": 172,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY AGAIN",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-play-again-normal@3x.png",
+   "scale": 3,
+   "w": 720,
+   "h": 258,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY AGAIN",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-play-again-pressed@1x.png",
+   "scale": 1,
+   "w": 240,
+   "h": 86,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY AGAIN",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-play-again-pressed@2x.png",
+   "scale": 2,
+   "w": 480,
+   "h": 172,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY AGAIN",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-play-again-pressed@3x.png",
+   "scale": 3,
+   "w": 720,
+   "h": 258,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY AGAIN",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-play-again-disabled@1x.png",
+   "scale": 1,
+   "w": 240,
+   "h": 86,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY AGAIN",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-play-again-disabled@2x.png",
+   "scale": 2,
+   "w": 480,
+   "h": 172,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY AGAIN",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-play-again-disabled@3x.png",
+   "scale": 3,
+   "w": 720,
+   "h": 258,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "PLAY AGAIN",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-next-level-normal@1x.png",
+   "scale": 1,
+   "w": 240,
+   "h": 86,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "NEXT LEVEL",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-next-level-normal@2x.png",
+   "scale": 2,
+   "w": 480,
+   "h": 172,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "NEXT LEVEL",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-next-level-normal@3x.png",
+   "scale": 3,
+   "w": 720,
+   "h": 258,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "NEXT LEVEL",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-next-level-pressed@1x.png",
+   "scale": 1,
+   "w": 240,
+   "h": 86,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "NEXT LEVEL",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-next-level-pressed@2x.png",
+   "scale": 2,
+   "w": 480,
+   "h": 172,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "NEXT LEVEL",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-next-level-pressed@3x.png",
+   "scale": 3,
+   "w": 720,
+   "h": 258,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "NEXT LEVEL",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-next-level-disabled@1x.png",
+   "scale": 1,
+   "w": 240,
+   "h": 86,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "NEXT LEVEL",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-next-level-disabled@2x.png",
+   "scale": 2,
+   "w": 480,
+   "h": 172,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "NEXT LEVEL",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-next-level-disabled@3x.png",
+   "scale": 3,
+   "w": 720,
+   "h": 258,
+   "size_pt": [
+    240,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "NEXT LEVEL",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 4
+  },
+  {
+   "file": "btn-baked-menu-normal@1x.png",
+   "scale": 1,
+   "w": 168,
+   "h": 86,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "MENU",
+   "variant": "secondary-ice",
+   "state": "normal",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-menu-normal@2x.png",
+   "scale": 2,
+   "w": 336,
+   "h": 172,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "MENU",
+   "variant": "secondary-ice",
+   "state": "normal",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-menu-normal@3x.png",
+   "scale": 3,
+   "w": 504,
+   "h": 258,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "MENU",
+   "variant": "secondary-ice",
+   "state": "normal",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-menu-pressed@1x.png",
+   "scale": 1,
+   "w": 168,
+   "h": 86,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "MENU",
+   "variant": "secondary-ice",
+   "state": "pressed",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-menu-pressed@2x.png",
+   "scale": 2,
+   "w": 336,
+   "h": 172,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "MENU",
+   "variant": "secondary-ice",
+   "state": "pressed",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-menu-pressed@3x.png",
+   "scale": 3,
+   "w": 504,
+   "h": 258,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "MENU",
+   "variant": "secondary-ice",
+   "state": "pressed",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-menu-disabled@1x.png",
+   "scale": 1,
+   "w": 168,
+   "h": 86,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "MENU",
+   "variant": "secondary-ice",
+   "state": "disabled",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-menu-disabled@2x.png",
+   "scale": 2,
+   "w": 336,
+   "h": 172,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "MENU",
+   "variant": "secondary-ice",
+   "state": "disabled",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-menu-disabled@3x.png",
+   "scale": 3,
+   "w": 504,
+   "h": 258,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "MENU",
+   "variant": "secondary-ice",
+   "state": "disabled",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-resume-normal@1x.png",
+   "scale": 1,
+   "w": 168,
+   "h": 86,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "RESUME",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-resume-normal@2x.png",
+   "scale": 2,
+   "w": 336,
+   "h": 172,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "RESUME",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-resume-normal@3x.png",
+   "scale": 3,
+   "w": 504,
+   "h": 258,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "RESUME",
+   "variant": "primary",
+   "state": "normal",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-resume-pressed@1x.png",
+   "scale": 1,
+   "w": 168,
+   "h": 86,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "RESUME",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-resume-pressed@2x.png",
+   "scale": 2,
+   "w": 336,
+   "h": 172,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "RESUME",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-resume-pressed@3x.png",
+   "scale": 3,
+   "w": 504,
+   "h": 258,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "RESUME",
+   "variant": "primary",
+   "state": "pressed",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-resume-disabled@1x.png",
+   "scale": 1,
+   "w": 168,
+   "h": 86,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "RESUME",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-resume-disabled@2x.png",
+   "scale": 2,
+   "w": 336,
+   "h": 172,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "RESUME",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 2
+  },
+  {
+   "file": "btn-baked-resume-disabled@3x.png",
+   "scale": 3,
+   "w": 504,
+   "h": 258,
+   "size_pt": [
+    168,
+    86
+   ],
+   "kind": "baked-label",
+   "label": "RESUME",
+   "variant": "primary",
+   "state": "disabled",
+   "tiles": 2
+  },
+  {
+   "file": "btn-chip-best-sample-normal@1x.png",
+   "scale": 1,
+   "w": 112,
+   "h": 50,
+   "size_pt": [
+    112,
+    50
+   ],
+   "kind": "chip-sample",
+   "label": "BEST 3",
+   "state": "normal"
+  },
+  {
+   "file": "btn-chip-best-sample-normal@2x.png",
+   "scale": 2,
+   "w": 224,
+   "h": 100,
+   "size_pt": [
+    112,
+    50
+   ],
+   "kind": "chip-sample",
+   "label": "BEST 3",
+   "state": "normal"
+  },
+  {
+   "file": "btn-chip-best-sample-normal@3x.png",
+   "scale": 3,
+   "w": 336,
+   "h": 150,
+   "size_pt": [
+    112,
+    50
+   ],
+   "kind": "chip-sample",
+   "label": "BEST 3",
+   "state": "normal"
+  },
+  {
+   "file": "btn-icon-sound-on-normal@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-on",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-on-normal@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-on",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-on-normal@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-on",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-on-pressed@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-on",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-on-pressed@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-on",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-on-pressed@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-on",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-on-disabled@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-on",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-on-disabled@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-on",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-on-disabled@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-on",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-off-normal@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-off",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-off-normal@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-off",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-off-normal@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-off",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-off-pressed@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-off",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-off-pressed@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-off",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-off-pressed@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-off",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-off-disabled@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-off",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-off-disabled@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-off",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-sound-off-disabled@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "sound-off",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-back-normal@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "back",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-back-normal@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "back",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-back-normal@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "back",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-back-pressed@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "back",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-back-pressed@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "back",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-back-pressed@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "back",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-back-disabled@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "back",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-back-disabled@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "back",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-back-disabled@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "back",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-pause-normal@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "pause",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-pause-normal@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "pause",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-pause-normal@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "pause",
+   "variant": "ice",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-pause-pressed@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "pause",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-pause-pressed@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "pause",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-pause-pressed@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "pause",
+   "variant": "ice",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-pause-disabled@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "pause",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-pause-disabled@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "pause",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-pause-disabled@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "pause",
+   "variant": "ice",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-close-normal@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "close",
+   "variant": "red",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-close-normal@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "close",
+   "variant": "red",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-close-normal@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "close",
+   "variant": "red",
+   "state": "normal",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-close-pressed@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "close",
+   "variant": "red",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-close-pressed@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "close",
+   "variant": "red",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-close-pressed@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "close",
+   "variant": "red",
+   "state": "pressed",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-close-disabled@1x.png",
+   "scale": 1,
+   "w": 60,
+   "h": 71,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "close",
+   "variant": "red",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-close-disabled@2x.png",
+   "scale": 2,
+   "w": 120,
+   "h": 142,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "close",
+   "variant": "red",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-icon-close-disabled@3x.png",
+   "scale": 3,
+   "w": 180,
+   "h": 213,
+   "size_pt": [
+    60.0,
+    71.0
+   ],
+   "kind": "icon-button",
+   "name": "close",
+   "variant": "red",
+   "state": "disabled",
+   "hit_diameter_pt": 48,
+   "hit_expand_to_pt": 48
+  },
+  {
+   "file": "btn-pad-duck-body-normal@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "yellow",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-duck-body-normal@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "yellow",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-duck-body-normal@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "yellow",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-duck-body-pressed@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "yellow",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-pad-duck-body-pressed@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "yellow",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-pad-duck-body-pressed@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "yellow",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-pad-duck-body-disabled@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "yellow",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-duck-body-disabled@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "yellow",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-duck-body-disabled@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "yellow",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-pack-body-normal@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "snow",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-pack-body-normal@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "snow",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-pack-body-normal@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "snow",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-pack-body-pressed@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "snow",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-pad-pack-body-pressed@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "snow",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-pad-pack-body-pressed@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "snow",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-pad-pack-body-disabled@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "snow",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-pack-body-disabled@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "snow",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-pad-pack-body-disabled@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "pad-body",
+   "variant": "snow",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-pack-normal@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "PACK",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-pack-normal@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "PACK",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-pack-normal@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "PACK",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-pack-pressed@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "PACK",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-baked-pack-pressed@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "PACK",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-baked-pack-pressed@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "PACK",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-baked-pack-disabled@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "PACK",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-pack-disabled@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "PACK",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-pack-disabled@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "PACK",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-duck-normal@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-duck-normal@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-duck-normal@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "normal",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-duck-pressed@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-baked-duck-pressed@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-baked-duck-pressed@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "pressed",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-baked-duck-disabled@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-duck-disabled@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-duck-disabled@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "disabled",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    51.5
+   ]
+  },
+  {
+   "file": "btn-baked-duck-active@1x.png",
+   "scale": 1,
+   "w": 91,
+   "h": 102,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "active",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-baked-duck-active@2x.png",
+   "scale": 2,
+   "w": 182,
+   "h": 204,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "active",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  },
+  {
+   "file": "btn-baked-duck-active@3x.png",
+   "scale": 3,
+   "w": 273,
+   "h": 306,
+   "size_pt": [
+    91.0,
+    102.0
+   ],
+   "kind": "baked-pad",
+   "label": "DUCK",
+   "state": "active",
+   "diameter_pt": 64,
+   "centre_pt": [
+    45.5,
+    54.0
+   ]
+  }
+ ]
+}

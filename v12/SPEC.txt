@@ -1,0 +1,12 @@
+BRRRAWL v2.6.0 SPEC (v12). Preview only. Change ONLY this. Keep everything from v2.5.0.
+1) ASSET BASE: v11 -> https://raw.githubusercontent.com/jfsanzone/snowball-art/main/v12/ (same filenames). logo.png is now the ONE-LINE horizontal BRRRAWL logo (1400x592, trimmed). og-image.png was rebuilt (1200x630). Point og:image and twitter:image at v12/og-image.png. Favicons and icons are unchanged; use v12 URLs.
+2) TITLE LOGO, sized by width with auto height (never squashed, no max-height):
+In the logo component, the default style changes from width "min(92vw, 520px, 62vh)" plus maxHeight 34vh/62vh to width "min(58vw, 760px, 110vh)", height auto, and NO maxHeight unless a maxH prop is passed. The how-to card's small logo keeps its current width/maxH props.
+Check the phone title stack: logo, then the button row, then the hint, with nothing clipped at 844x390 or 667x375.
+3) BUTTON KIT (branding's): fetch v12/buttons.css and REPLACE the v11 buttons.css block you appended last time with it, VERBATIM, at the very end of the global CSS. Kit art is in v12/ui/:
+9-slice bodies 132x86pt (insets 42 T/B, 48 L/R), chip 88x50, icon buttons, Pack/Duck pads, Fredoka 700 live labels.
+It maps .card-pill to the snow body with a dark label, .card-pill--sun to the yellow body with a white label and ink stroke, .hud-chip to the chip body, .hud-mute to btn-icon-sound-on/off (uses aria-label "Unmute sound" for the off state), .pad-btn to the baked pack/duck pads (duck-active when data-pressed="true"), and .play-btn__art to btn-baked-play.
+Also set the PLAY <img> src to v12/ui/btn-baked-play-normal@2x.png.
+Don't change the button DOM, labels or aria-labels; the CSS depends on them. Keep at least 44px tap targets.
+Update the data-keepout rects so the bigger pads and the mute button are covered, and keep the HUD and tray clear of each other on phones.
+4) Bump the version to v2.6.0. Zero console errors.
