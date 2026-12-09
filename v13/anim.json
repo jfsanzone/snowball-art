@@ -1,0 +1,31 @@
+{
+ "_doc": "Distance-driven walk cycles. frame = floor(dist/D)%N, D = px240*kidDrawH/240. start frame ~startMs before frame 01, stop frame ~stopMs before idle. Files: <prefix>NN.png, <prefix>start.png, <prefix>stop.png, with @2x variants under walk/2x/ (same names + @2x). Never mirror; reverse when backing up.",
+ "red": {
+  "prefix": "walk/red-kid-walk-",
+  "frames": 8,
+  "D": 8.67,
+  "startMs": 80,
+  "stopMs": 110
+ },
+ "blue": {
+  "prefix": "walk/blue-kid-walk-",
+  "frames": 8,
+  "D": 9.26,
+  "startMs": 80,
+  "stopMs": 110
+ },
+ "redboss": {
+  "prefix": "walk/red-boss-walk-",
+  "frames": 8,
+  "D": 4.66,
+  "startMs": 80,
+  "stopMs": 110
+ },
+ "blueboss": {
+  "prefix": "walk/blue-boss-walk-",
+  "frames": 8,
+  "D": 4.48,
+  "startMs": 80,
+  "stopMs": 110
+ }
+}

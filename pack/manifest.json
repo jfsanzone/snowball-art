@@ -1,0 +1,2739 @@
+{
+ "generated": "2026-12-09 11:24:34",
+ "base": "{{PACK_BASE}}/",
+ "sizing": {
+  "scale": 1.0,
+  "menu_bg_phone": [
+   1400,
+   646
+  ],
+  "kid_px": 138,
+  "boss_px": 138,
+  "fort_w": 336,
+  "prop_scale": 0.66,
+  "icon_px": 56,
+  "logo_w": 946,
+  "menu_bg_w": 1600,
+  "arena_desktop_w": 1776,
+  "arena_phone_w": 1862,
+  "logical_stage": [
+   592,
+   320
+  ],
+  "kid_canvas_logical": 41.05
+ },
+ "totals_bytes": {
+  "phone_tier0": 152493,
+  "phone_tier0_art": 152493,
+  "phone_tier0_audio": 0,
+  "phone_tier1": 954340,
+  "phone_tier1_art": 388306,
+  "phone_tier1_audio": 566034,
+  "phone_tier2": 519067,
+  "phone_tier2_art": 139089,
+  "phone_tier2_audio": 379978,
+  "phone_tieralt": 181033,
+  "phone_tieralt_art": 181033,
+  "phone_tieralt_audio": 0,
+  "desktop_tier0": 174771,
+  "desktop_tier0_art": 174771,
+  "desktop_tier0_audio": 0,
+  "desktop_tier1": 969806,
+  "desktop_tier1_art": 403772,
+  "desktop_tier1_audio": 566034,
+  "desktop_tier2": 519067,
+  "desktop_tier2_art": 139089,
+  "desktop_tier2_audio": 379978,
+  "desktop_tieralt": 183579,
+  "desktop_tieralt_art": 183579,
+  "desktop_tieralt_audio": 0,
+  "mp3_fallback_tier1": 654084,
+  "mp3_fallback_tier2": 368484,
+  "avif_saving_tier0": 11609
+ },
+ "old": {
+  "images_bytes": 3799194,
+  "audio_bytes": 2583094,
+  "total_bytes": 6382288
+ },
+ "tiers": {
+  "0": [
+   {
+    "path": "img/bg_menu.webp",
+    "bytes": 45502,
+    "kind": "bg",
+    "device": "desktop",
+    "fmt": "webp"
+   },
+   {
+    "path": "img/bg_menu.avif",
+    "bytes": 46503,
+    "kind": "bg-alt",
+    "device": "desktop",
+    "fmt": "avif"
+   },
+   {
+    "path": "img/bg_menu.jpg",
+    "bytes": 72303,
+    "kind": "bg-alt",
+    "device": "desktop",
+    "fmt": "jpg"
+   },
+   {
+    "path": "img/bg_menu_phone.webp",
+    "bytes": 23224,
+    "kind": "bg",
+    "device": "phone",
+    "fmt": "webp"
+   },
+   {
+    "path": "img/bg_menu_phone.avif",
+    "bytes": 23070,
+    "kind": "bg-alt",
+    "device": "phone",
+    "fmt": "avif"
+   },
+   {
+    "path": "img/bg_menu_phone.jpg",
+    "bytes": 36364,
+    "kind": "bg-alt",
+    "device": "phone",
+    "fmt": "jpg"
+   },
+   {
+    "path": "img/logo.webp",
+    "bytes": 67212,
+    "kind": "logo",
+    "fmt": "webp"
+   },
+   {
+    "path": "img/logo.avif",
+    "bytes": 55757,
+    "kind": "logo-alt",
+    "fmt": "avif"
+   },
+   {
+    "path": "img/icon.webp",
+    "bytes": 2112,
+    "kind": "icon",
+    "fmt": "webp"
+   },
+   {
+    "path": "ui/btn-baked-play-normal@2x.webp",
+    "bytes": 10946,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-secondary-snow-normal-body@2x.webp",
+    "bytes": 5814,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "buttons.css",
+    "bytes": 5489,
+    "kind": "css"
+   },
+   {
+    "path": "fonts/fredoka-latin.woff2",
+    "bytes": 18128,
+    "kind": "font"
+   },
+   {
+    "path": "fonts/nunito-latin.woff2",
+    "bytes": 19260,
+    "kind": "font"
+   },
+   {
+    "path": "fonts.css",
+    "bytes": 308,
+    "kind": "css"
+   }
+  ],
+  "1": [
+   {
+    "path": "atlas/kid_red.webp",
+    "bytes": 45136,
+    "kind": "atlas"
+   },
+   {
+    "path": "atlas/kid_red.json",
+    "bytes": 5229,
+    "kind": "atlas-json"
+   },
+   {
+    "path": "atlas/kid_blue.webp",
+    "bytes": 45826,
+    "kind": "atlas"
+   },
+   {
+    "path": "atlas/kid_blue.json",
+    "bytes": 5240,
+    "kind": "atlas-json"
+   },
+   {
+    "path": "atlas/forts.webp",
+    "bytes": 71938,
+    "kind": "atlas"
+   },
+   {
+    "path": "atlas/forts.json",
+    "bytes": 1944,
+    "kind": "atlas-json"
+   },
+   {
+    "path": "atlas/fx.webp",
+    "bytes": 38622,
+    "kind": "atlas"
+   },
+   {
+    "path": "atlas/fx.json",
+    "bytes": 4389,
+    "kind": "atlas-json"
+   },
+   {
+    "path": "img/bg_arena.webp",
+    "bytes": 59774,
+    "kind": "bg",
+    "device": "desktop",
+    "fmt": "webp"
+   },
+   {
+    "path": "img/bg_arena.avif",
+    "bytes": 51431,
+    "kind": "bg-alt",
+    "device": "desktop",
+    "fmt": "avif"
+   },
+   {
+    "path": "img/bg_arena.jpg",
+    "bytes": 81717,
+    "kind": "bg-alt",
+    "device": "desktop",
+    "fmt": "jpg"
+   },
+   {
+    "path": "img/bg_arena_mobile.webp",
+    "bytes": 44308,
+    "kind": "bg",
+    "device": "phone",
+    "fmt": "webp"
+   },
+   {
+    "path": "img/bg_arena_mobile.avif",
+    "bytes": 36984,
+    "kind": "bg-alt",
+    "device": "phone",
+    "fmt": "avif"
+   },
+   {
+    "path": "img/bg_arena_mobile.jpg",
+    "bytes": 60203,
+    "kind": "bg-alt",
+    "device": "phone",
+    "fmt": "jpg"
+   },
+   {
+    "path": "img/ui_panel.webp",
+    "bytes": 14918,
+    "kind": "ui",
+    "fmt": "webp"
+   },
+   {
+    "path": "ui/btn-baked-duck-active@2x.webp",
+    "bytes": 11156,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-duck-normal@2x.webp",
+    "bytes": 10726,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-duck-pressed@2x.webp",
+    "bytes": 10700,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-pack-normal@2x.webp",
+    "bytes": 9654,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-pack-pressed@2x.webp",
+    "bytes": 9650,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-play-pressed@2x.webp",
+    "bytes": 11086,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-chip-snow-normal-body@2x.webp",
+    "bytes": 3596,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-sound-off-normal@2x.webp",
+    "bytes": 4920,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-sound-off-pressed@2x.webp",
+    "bytes": 4852,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-sound-on-normal@2x.webp",
+    "bytes": 4908,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-sound-on-pressed@2x.webp",
+    "bytes": 4848,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-primary-normal-body@2x.webp",
+    "bytes": 6600,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-primary-pressed-body@2x.webp",
+    "bytes": 6536,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-secondary-snow-pressed-body@2x.webp",
+    "bytes": 5638,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "audio/music.ogg",
+    "bytes": 317191,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/amb_wind.ogg",
+    "bytes": 81254,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx.ogg",
+    "bytes": 167589,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/audio.json",
+    "bytes": 5886,
+    "kind": "json"
+   }
+  ],
+  "2": [
+   {
+    "path": "atlas/boss_red.webp",
+    "bytes": 48090,
+    "kind": "atlas"
+   },
+   {
+    "path": "atlas/boss_red.json",
+    "bytes": 4134,
+    "kind": "atlas-json"
+   },
+   {
+    "path": "atlas/boss_blue.webp",
+    "bytes": 54106,
+    "kind": "atlas"
+   },
+   {
+    "path": "atlas/boss_blue.json",
+    "bytes": 4141,
+    "kind": "atlas-json"
+   },
+   {
+    "path": "atlas/fx_boss.webp",
+    "bytes": 5406,
+    "kind": "atlas"
+   },
+   {
+    "path": "atlas/fx_boss.json",
+    "bytes": 658,
+    "kind": "atlas-json"
+   },
+   {
+    "path": "ui/btn-baked-duck-disabled@2x.webp",
+    "bytes": 8914,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-pack-disabled@2x.webp",
+    "bytes": 8668,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-secondary-snow-disabled-body@2x.webp",
+    "bytes": 4972,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "audio/music_boss.ogg",
+    "bytes": 283996,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sting_win.ogg",
+    "bytes": 57905,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sting_lose.ogg",
+    "bytes": 38077,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   }
+  ],
+  "alt": [
+   {
+    "path": "atlas/props.webp",
+    "bytes": 161686,
+    "kind": "atlas"
+   },
+   {
+    "path": "atlas/props.json",
+    "bytes": 7155,
+    "kind": "atlas-json"
+   },
+   {
+    "path": "img/bg_arena_ground.webp",
+    "bytes": 14738,
+    "kind": "bg",
+    "device": "desktop",
+    "fmt": "webp"
+   },
+   {
+    "path": "img/bg_arena_ground.avif",
+    "bytes": 10291,
+    "kind": "bg-alt",
+    "device": "desktop",
+    "fmt": "avif"
+   },
+   {
+    "path": "img/bg_arena_ground.jpg",
+    "bytes": 25254,
+    "kind": "bg-alt",
+    "device": "desktop",
+    "fmt": "jpg"
+   },
+   {
+    "path": "img/bg_arena_ground_mobile.webp",
+    "bytes": 12192,
+    "kind": "bg",
+    "device": "phone",
+    "fmt": "webp"
+   },
+   {
+    "path": "img/bg_arena_ground_mobile.avif",
+    "bytes": 7785,
+    "kind": "bg-alt",
+    "device": "phone",
+    "fmt": "avif"
+   },
+   {
+    "path": "img/bg_arena_ground_mobile.jpg",
+    "bytes": 20316,
+    "kind": "bg-alt",
+    "device": "phone",
+    "fmt": "jpg"
+   }
+  ],
+  "opt": [
+   {
+    "path": "ui/btn-baked-duck-active@3x.webp",
+    "bytes": 18854,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-duck-disabled@3x.webp",
+    "bytes": 14686,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-duck-normal@3x.webp",
+    "bytes": 17868,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-duck-pressed@3x.webp",
+    "bytes": 17720,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-how-to-play-disabled@2x.webp",
+    "bytes": 11254,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-how-to-play-disabled@3x.webp",
+    "bytes": 18104,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-how-to-play-normal@2x.webp",
+    "bytes": 13232,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-how-to-play-normal@3x.webp",
+    "bytes": 21084,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-how-to-play-pressed@2x.webp",
+    "bytes": 13190,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-how-to-play-pressed@3x.webp",
+    "bytes": 21052,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-menu-disabled@2x.webp",
+    "bytes": 8362,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-menu-disabled@3x.webp",
+    "bytes": 13050,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-menu-normal@2x.webp",
+    "bytes": 9718,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-menu-normal@3x.webp",
+    "bytes": 14950,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-menu-pressed@2x.webp",
+    "bytes": 9658,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-menu-pressed@3x.webp",
+    "bytes": 15122,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-next-level-disabled@2x.webp",
+    "bytes": 11734,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-next-level-disabled@3x.webp",
+    "bytes": 18358,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-next-level-normal@2x.webp",
+    "bytes": 15002,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-next-level-normal@3x.webp",
+    "bytes": 24308,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-next-level-pressed@2x.webp",
+    "bytes": 15214,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-next-level-pressed@3x.webp",
+    "bytes": 24580,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-pack-disabled@3x.webp",
+    "bytes": 14382,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-pack-normal@3x.webp",
+    "bytes": 16438,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-pack-pressed@3x.webp",
+    "bytes": 16082,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-play-again-disabled@2x.webp",
+    "bytes": 12410,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-play-again-disabled@3x.webp",
+    "bytes": 19944,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-play-again-normal@2x.webp",
+    "bytes": 16102,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-play-again-normal@3x.webp",
+    "bytes": 25644,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-play-again-pressed@2x.webp",
+    "bytes": 16270,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-play-again-pressed@3x.webp",
+    "bytes": 26102,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-play-disabled@2x.webp",
+    "bytes": 8316,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-play-disabled@3x.webp",
+    "bytes": 13056,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-play-normal@3x.webp",
+    "bytes": 17616,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-play-pressed@3x.webp",
+    "bytes": 17950,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-resume-disabled@2x.webp",
+    "bytes": 9236,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-resume-disabled@3x.webp",
+    "bytes": 14556,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-resume-normal@2x.webp",
+    "bytes": 11780,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-resume-normal@3x.webp",
+    "bytes": 19084,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-baked-resume-pressed@2x.webp",
+    "bytes": 11842,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-baked-resume-pressed@3x.webp",
+    "bytes": 19394,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-blue-disabled-body@2x.webp",
+    "bytes": 4972,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-blue-disabled-body@3x.webp",
+    "bytes": 7958,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-blue-normal-body@2x.webp",
+    "bytes": 5604,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-blue-normal-body@3x.webp",
+    "bytes": 8714,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-blue-pressed-body@2x.webp",
+    "bytes": 5440,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-blue-pressed-body@3x.webp",
+    "bytes": 8802,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-chip-best-sample-normal@2x.webp",
+    "bytes": 5728,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-chip-best-sample-normal@3x.webp",
+    "bytes": 9192,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-chip-snow-disabled-body@2x.webp",
+    "bytes": 3208,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-chip-snow-disabled-body@3x.webp",
+    "bytes": 4922,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-chip-snow-normal-body@3x.webp",
+    "bytes": 5558,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-chip-snow-pressed-body@2x.webp",
+    "bytes": 3656,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-chip-snow-pressed-body@3x.webp",
+    "bytes": 5440,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-back-disabled@2x.webp",
+    "bytes": 3886,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-back-disabled@3x.webp",
+    "bytes": 6080,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-back-normal@2x.webp",
+    "bytes": 4462,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-back-normal@3x.webp",
+    "bytes": 7040,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-back-pressed@2x.webp",
+    "bytes": 4394,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-back-pressed@3x.webp",
+    "bytes": 6952,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-close-disabled@2x.webp",
+    "bytes": 3996,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-close-disabled@3x.webp",
+    "bytes": 6332,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-close-normal@2x.webp",
+    "bytes": 4510,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-close-normal@3x.webp",
+    "bytes": 7094,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-close-pressed@2x.webp",
+    "bytes": 4534,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-close-pressed@3x.webp",
+    "bytes": 7162,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-pause-disabled@2x.webp",
+    "bytes": 3638,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-pause-disabled@3x.webp",
+    "bytes": 5584,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-pause-normal@2x.webp",
+    "bytes": 4152,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-pause-normal@3x.webp",
+    "bytes": 6524,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-pause-pressed@2x.webp",
+    "bytes": 4166,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-pause-pressed@3x.webp",
+    "bytes": 6522,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-sound-off-disabled@2x.webp",
+    "bytes": 4430,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-sound-off-disabled@3x.webp",
+    "bytes": 6746,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-sound-off-normal@3x.webp",
+    "bytes": 7596,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-sound-off-pressed@3x.webp",
+    "bytes": 7644,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-sound-on-disabled@2x.webp",
+    "bytes": 4326,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-icon-sound-on-disabled@3x.webp",
+    "bytes": 6612,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-sound-on-normal@3x.webp",
+    "bytes": 7498,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-icon-sound-on-pressed@3x.webp",
+    "bytes": 7620,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-pad-duck-body-disabled@2x.webp",
+    "bytes": 7354,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-pad-duck-body-disabled@3x.webp",
+    "bytes": 11696,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-pad-duck-body-normal@2x.webp",
+    "bytes": 8840,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-pad-duck-body-normal@3x.webp",
+    "bytes": 14354,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-pad-duck-body-pressed@2x.webp",
+    "bytes": 8846,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-pad-duck-body-pressed@3x.webp",
+    "bytes": 14182,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-pad-pack-body-disabled@2x.webp",
+    "bytes": 7354,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-pad-pack-body-disabled@3x.webp",
+    "bytes": 11696,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-pad-pack-body-normal@2x.webp",
+    "bytes": 7968,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-pad-pack-body-normal@3x.webp",
+    "bytes": 12808,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-pad-pack-body-pressed@2x.webp",
+    "bytes": 7852,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-pad-pack-body-pressed@3x.webp",
+    "bytes": 12432,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-primary-disabled-body@2x.webp",
+    "bytes": 4972,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-primary-disabled-body@3x.webp",
+    "bytes": 7958,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-primary-normal-body@3x.webp",
+    "bytes": 10304,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-primary-pressed-body@3x.webp",
+    "bytes": 10304,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-red-disabled-body@2x.webp",
+    "bytes": 4972,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-red-disabled-body@3x.webp",
+    "bytes": 7958,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-red-normal-body@2x.webp",
+    "bytes": 5894,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-red-normal-body@3x.webp",
+    "bytes": 9126,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-red-pressed-body@2x.webp",
+    "bytes": 5878,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-red-pressed-body@3x.webp",
+    "bytes": 9376,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-secondary-ice-disabled-body@2x.webp",
+    "bytes": 4972,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-secondary-ice-disabled-body@3x.webp",
+    "bytes": 7958,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-secondary-ice-normal-body@2x.webp",
+    "bytes": 5690,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-secondary-ice-normal-body@3x.webp",
+    "bytes": 9088,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-secondary-ice-pressed-body@2x.webp",
+    "bytes": 5792,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/btn-secondary-ice-pressed-body@3x.webp",
+    "bytes": 9190,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-secondary-snow-disabled-body@3x.webp",
+    "bytes": 7958,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-secondary-snow-normal-body@3x.webp",
+    "bytes": 8890,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/btn-secondary-snow-pressed-body@3x.webp",
+    "bytes": 9024,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/icon-flag@2x.webp",
+    "bytes": 860,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/icon-flag@3x.webp",
+    "bytes": 1190,
+    "kind": "ui",
+    "dpr": 3
+   },
+   {
+    "path": "ui/icon-star@2x.webp",
+    "bytes": 1602,
+    "kind": "ui",
+    "dpr": 2
+   },
+   {
+    "path": "ui/icon-star@3x.webp",
+    "bytes": 2320,
+    "kind": "ui",
+    "dpr": 3
+   }
+  ],
+  "compat": [
+   {
+    "path": "compat/fx_heal.webp",
+    "bytes": 6308,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_pack.webp",
+    "bytes": 2730,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk_04.webp",
+    "bytes": 2592,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk_04.webp",
+    "bytes": 2650,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon_duck.webp",
+    "bytes": 1288,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_windup.webp",
+    "bytes": 3958,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_cheer.webp",
+    "bytes": 3092,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_walk_02.webp",
+    "bytes": 3976,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_walk_06.webp",
+    "bytes": 3934,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_ko.webp",
+    "bytes": 3148,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk_03.webp",
+    "bytes": 2450,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk_02.webp",
+    "bytes": 2560,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_walk_02.webp",
+    "bytes": 3566,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk_start.webp",
+    "bytes": 2502,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_windup.webp",
+    "bytes": 3170,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk_stop.webp",
+    "bytes": 2590,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_hit.webp",
+    "bytes": 3588,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_walk_08.webp",
+    "bytes": 3494,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk_05.webp",
+    "bytes": 2682,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk_05.webp",
+    "bytes": 2760,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fort_red_cracked.webp",
+    "bytes": 13456,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_walk_06.webp",
+    "bytes": 3512,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_idle.webp",
+    "bytes": 3648,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon_crown.webp",
+    "bytes": 1272,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_idle.webp",
+    "bytes": 2676,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk2.webp",
+    "bytes": 2836,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk1.webp",
+    "bytes": 2844,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon_star.webp",
+    "bytes": 1218,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_throw.webp",
+    "bytes": 3010,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/bg_menu.webp",
+    "bytes": 45502,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_throw.webp",
+    "bytes": 4668,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_idle.webp",
+    "bytes": 2818,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_throw.webp",
+    "bytes": 3156,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_walk_07.webp",
+    "bytes": 3506,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_walk_stop.webp",
+    "bytes": 3486,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon_sound_on.webp",
+    "bytes": 1208,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk_06.webp",
+    "bytes": 2600,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk_07.webp",
+    "bytes": 2518,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fx_hit.webp",
+    "bytes": 2654,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_walk_05.webp",
+    "bytes": 3878,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fx_splat.webp",
+    "bytes": 5590,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_walk_03.webp",
+    "bytes": 3538,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon.webp",
+    "bytes": 1980,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_walk_stop.webp",
+    "bytes": 4022,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_walk_04.webp",
+    "bytes": 3926,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_duck.webp",
+    "bytes": 2070,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_hit.webp",
+    "bytes": 3930,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/ui_wind.webp",
+    "bytes": 2016,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk1.webp",
+    "bytes": 2878,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_ko.webp",
+    "bytes": 2318,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fort_red.webp",
+    "bytes": 12922,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_ko.webp",
+    "bytes": 3144,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/bg_arena_mobile.webp",
+    "bytes": 44308,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk_stop.webp",
+    "bytes": 2528,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_walk_04.webp",
+    "bytes": 3724,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon_sound_off.webp",
+    "bytes": 1074,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_windup.webp",
+    "bytes": 4806,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fx_snowball_flight.webp",
+    "bytes": 932,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon_pack.webp",
+    "bytes": 1558,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk_03.webp",
+    "bytes": 2556,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_cheer.webp",
+    "bytes": 3090,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_duck.webp",
+    "bytes": 2502,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk_06.webp",
+    "bytes": 2550,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk_01.webp",
+    "bytes": 2792,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon_flag.webp",
+    "bytes": 704,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fx_frozen_boss.webp",
+    "bytes": 5648,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_ko.webp",
+    "bytes": 2428,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fort_red_rubble.webp",
+    "bytes": 12252,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_walk_start.webp",
+    "bytes": 3496,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/pk_cocoa.webp",
+    "bytes": 1584,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_walk_01.webp",
+    "bytes": 4168,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fort_blue_cracked.webp",
+    "bytes": 13188,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/ui_panel.webp",
+    "bytes": 14918,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fx_frozen.webp",
+    "bytes": 4738,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk_start.webp",
+    "bytes": 2632,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/logo.webp",
+    "bytes": 81130,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fort_blue.webp",
+    "bytes": 12506,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_walk_07.webp",
+    "bytes": 3976,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk_08.webp",
+    "bytes": 2572,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_pack.webp",
+    "bytes": 2578,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk_01.webp",
+    "bytes": 2686,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk2.webp",
+    "bytes": 2836,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fx_pile.webp",
+    "bytes": 1918,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fort_blue_rubble.webp",
+    "bytes": 12272,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_windup.webp",
+    "bytes": 3262,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk_02.webp",
+    "bytes": 2630,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_walk_08.webp",
+    "bytes": 4104,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_hit.webp",
+    "bytes": 5306,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_throw.webp",
+    "bytes": 4088,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon_heart.webp",
+    "bytes": 1044,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/pk_ice.webp",
+    "bytes": 1706,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fx_snowball.webp",
+    "bytes": 936,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blue_walk_08.webp",
+    "bytes": 2694,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fx_ground.webp",
+    "bytes": 2172,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_walk_01.webp",
+    "bytes": 3364,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/fx_power.webp",
+    "bytes": 2132,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon_wind.webp",
+    "bytes": 1290,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_walk_05.webp",
+    "bytes": 3674,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/bg_arena.webp",
+    "bytes": 59774,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/icon_ammo.webp",
+    "bytes": 1054,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_walk_03.webp",
+    "bytes": 4034,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/red_walk_07.webp",
+    "bytes": 2450,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_walk_start.webp",
+    "bytes": 4024,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/blueboss_idle.webp",
+    "bytes": 4170,
+    "kind": "compat"
+   },
+   {
+    "path": "compat/redboss_hit.webp",
+    "bytes": 5744,
+    "kind": "compat"
+   },
+   {
+    "path": "audio/sfx_single/boss_enter.ogg",
+    "bytes": 15051,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/boss_enter.mp3",
+    "bytes": 18092,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/boss_ko.ogg",
+    "bytes": 14727,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/boss_ko.mp3",
+    "bytes": 19628,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/charge_tick.ogg",
+    "bytes": 6840,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/charge_tick.mp3",
+    "bytes": 10028,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/freeze.ogg",
+    "bytes": 5588,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/freeze.mp3",
+    "bytes": 7724,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/heal.ogg",
+    "bytes": 7079,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/heal.mp3",
+    "bytes": 8492,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/hit_1.ogg",
+    "bytes": 1711,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/hit_1.mp3",
+    "bytes": 3116,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/hit_2.ogg",
+    "bytes": 1733,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/hit_2.mp3",
+    "bytes": 3116,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/hit_3.ogg",
+    "bytes": 1737,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/hit_3.mp3",
+    "bytes": 3116,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/ko.ogg",
+    "bytes": 7621,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/ko.mp3",
+    "bytes": 7724,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/miss_poof_1.ogg",
+    "bytes": 2310,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/miss_poof_1.mp3",
+    "bytes": 4076,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/miss_poof_2.ogg",
+    "bytes": 2286,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/miss_poof_2.mp3",
+    "bytes": 4076,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/oof_blue_1.ogg",
+    "bytes": 2541,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/oof_blue_1.mp3",
+    "bytes": 3116,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/oof_blue_2.ogg",
+    "bytes": 2749,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/oof_blue_2.mp3",
+    "bytes": 3308,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/oof_red_1.ogg",
+    "bytes": 2369,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/oof_red_1.mp3",
+    "bytes": 3116,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/oof_red_2.ogg",
+    "bytes": 2503,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/oof_red_2.mp3",
+    "bytes": 3308,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/pack_1.ogg",
+    "bytes": 2105,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/pack_1.mp3",
+    "bytes": 3500,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/pack_2.ogg",
+    "bytes": 2317,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/pack_2.mp3",
+    "bytes": 3884,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/pickup.ogg",
+    "bytes": 4364,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/pickup.mp3",
+    "bytes": 5228,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/power_release.ogg",
+    "bytes": 3637,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/power_release.mp3",
+    "bytes": 6188,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/round_start.ogg",
+    "bytes": 13457,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/round_start.mp3",
+    "bytes": 14060,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/throw_1.ogg",
+    "bytes": 1721,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/throw_1.mp3",
+    "bytes": 2924,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/throw_2.ogg",
+    "bytes": 1844,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/throw_2.mp3",
+    "bytes": 3116,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/throw_3.ogg",
+    "bytes": 2032,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/throw_3.mp3",
+    "bytes": 3308,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/ui_tap.ogg",
+    "bytes": 671,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/ui_tap.mp3",
+    "bytes": 1388,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/wall_collapse.ogg",
+    "bytes": 6751,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/wall_collapse.mp3",
+    "bytes": 11948,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/wall_crack_1.ogg",
+    "bytes": 1383,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/wall_crack_1.mp3",
+    "bytes": 2348,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/wall_crack_2.ogg",
+    "bytes": 1625,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/wall_crack_2.mp3",
+    "bytes": 2732,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/wall_hit_1.ogg",
+    "bytes": 1447,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/wall_hit_1.mp3",
+    "bytes": 2732,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/wall_hit_2.ogg",
+    "bytes": 1468,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/wall_hit_2.mp3",
+    "bytes": 2732,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/wall_hit_3.ogg",
+    "bytes": 1401,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/wall_hit_3.mp3",
+    "bytes": 2732,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/wind_gust_1.ogg",
+    "bytes": 7659,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/wind_gust_1.mp3",
+    "bytes": 12908,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   },
+   {
+    "path": "audio/sfx_single/wind_gust_2.ogg",
+    "bytes": 9321,
+    "kind": "audio",
+    "fmt": "opus-ogg"
+   },
+   {
+    "path": "audio/sfx_single/wind_gust_2.mp3",
+    "bytes": 15788,
+    "kind": "audio-fallback",
+    "fmt": "mp3"
+   }
+  ]
+ },
+ "fallbacks": {
+  "1": [
+   {
+    "path": "audio/music.mp3",
+    "bytes": 301868
+   },
+   {
+    "path": "audio/amb_wind.mp3",
+    "bytes": 116588
+   },
+   {
+    "path": "audio/sfx.mp3",
+    "bytes": 235628
+   }
+  ],
+  "2": [
+   {
+    "path": "audio/music_boss.mp3",
+    "bytes": 280556
+   },
+   {
+    "path": "audio/sting_win.mp3",
+    "bytes": 55916
+   },
+   {
+    "path": "audio/sting_lose.mp3",
+    "bytes": 32012
+   }
+  ]
+ },
+ "frame_map": {
+  "red_cheer": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_cheer"
+  },
+  "red_duck": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_duck"
+  },
+  "red_hit": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_hit"
+  },
+  "red_idle": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_idle"
+  },
+  "red_ko": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_ko"
+  },
+  "red_pack": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_pack"
+  },
+  "red_throw": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_throw"
+  },
+  "red_walk_01": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk_01"
+  },
+  "red_walk_02": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk_02"
+  },
+  "red_walk_03": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk_03"
+  },
+  "red_walk_04": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk_04"
+  },
+  "red_walk_05": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk_05"
+  },
+  "red_walk_06": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk_06"
+  },
+  "red_walk_07": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk_07"
+  },
+  "red_walk_08": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk_08"
+  },
+  "red_walk_start": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk_start"
+  },
+  "red_walk_stop": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk_stop"
+  },
+  "red_walk1": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk1"
+  },
+  "red_walk2": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_walk2"
+  },
+  "red_windup": {
+   "file": "atlas/kid_red.webp",
+   "frame": "red_windup"
+  },
+  "redboss_hit": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_hit"
+  },
+  "redboss_idle": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_idle"
+  },
+  "redboss_ko": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_ko"
+  },
+  "redboss_throw": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_throw"
+  },
+  "redboss_walk_01": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_walk_01"
+  },
+  "redboss_walk_02": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_walk_02"
+  },
+  "redboss_walk_03": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_walk_03"
+  },
+  "redboss_walk_04": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_walk_04"
+  },
+  "redboss_walk_05": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_walk_05"
+  },
+  "redboss_walk_06": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_walk_06"
+  },
+  "redboss_walk_07": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_walk_07"
+  },
+  "redboss_walk_08": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_walk_08"
+  },
+  "redboss_walk_start": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_walk_start"
+  },
+  "redboss_walk_stop": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_walk_stop"
+  },
+  "redboss_windup": {
+   "file": "atlas/boss_red.webp",
+   "frame": "redboss_windup"
+  },
+  "blue_cheer": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_cheer"
+  },
+  "blue_duck": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_duck"
+  },
+  "blue_hit": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_hit"
+  },
+  "blue_idle": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_idle"
+  },
+  "blue_ko": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_ko"
+  },
+  "blue_pack": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_pack"
+  },
+  "blue_throw": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_throw"
+  },
+  "blue_walk_01": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk_01"
+  },
+  "blue_walk_02": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk_02"
+  },
+  "blue_walk_03": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk_03"
+  },
+  "blue_walk_04": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk_04"
+  },
+  "blue_walk_05": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk_05"
+  },
+  "blue_walk_06": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk_06"
+  },
+  "blue_walk_07": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk_07"
+  },
+  "blue_walk_08": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk_08"
+  },
+  "blue_walk_start": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk_start"
+  },
+  "blue_walk_stop": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk_stop"
+  },
+  "blue_walk1": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk1"
+  },
+  "blue_walk2": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_walk2"
+  },
+  "blue_windup": {
+   "file": "atlas/kid_blue.webp",
+   "frame": "blue_windup"
+  },
+  "blueboss_hit": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_hit"
+  },
+  "blueboss_idle": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_idle"
+  },
+  "blueboss_ko": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_ko"
+  },
+  "blueboss_throw": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_throw"
+  },
+  "blueboss_walk_01": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_walk_01"
+  },
+  "blueboss_walk_02": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_walk_02"
+  },
+  "blueboss_walk_03": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_walk_03"
+  },
+  "blueboss_walk_04": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_walk_04"
+  },
+  "blueboss_walk_05": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_walk_05"
+  },
+  "blueboss_walk_06": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_walk_06"
+  },
+  "blueboss_walk_07": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_walk_07"
+  },
+  "blueboss_walk_08": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_walk_08"
+  },
+  "blueboss_walk_start": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_walk_start"
+  },
+  "blueboss_walk_stop": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_walk_stop"
+  },
+  "blueboss_windup": {
+   "file": "atlas/boss_blue.webp",
+   "frame": "blueboss_windup"
+  },
+  "fort_red": {
+   "file": "atlas/forts.webp",
+   "frame": "fort_red"
+  },
+  "fort_red_cracked": {
+   "file": "atlas/forts.webp",
+   "frame": "fort_red_cracked"
+  },
+  "fort_red_rubble": {
+   "file": "atlas/forts.webp",
+   "frame": "fort_red_rubble"
+  },
+  "fort_blue": {
+   "file": "atlas/forts.webp",
+   "frame": "fort_blue"
+  },
+  "fort_blue_cracked": {
+   "file": "atlas/forts.webp",
+   "frame": "fort_blue_cracked"
+  },
+  "fort_blue_rubble": {
+   "file": "atlas/forts.webp",
+   "frame": "fort_blue_rubble"
+  },
+  "fx_pile": {
+   "file": "atlas/fx.webp",
+   "frame": "fx_pile"
+  },
+  "fx_snowball": {
+   "file": "atlas/fx.webp",
+   "frame": "fx_snowball"
+  },
+  "fx_snowball_flight": {
+   "file": "atlas/fx.webp",
+   "frame": "fx_snowball_flight"
+  },
+  "fx_splat": {
+   "file": "atlas/fx.webp",
+   "frame": "fx_splat"
+  },
+  "fx_ground": {
+   "file": "atlas/fx.webp",
+   "frame": "fx_ground"
+  },
+  "fx_hit": {
+   "file": "atlas/fx.webp",
+   "frame": "fx_hit"
+  },
+  "fx_power": {
+   "file": "atlas/fx.webp",
+   "frame": "fx_power"
+  },
+  "fx_heal": {
+   "file": "atlas/fx.webp",
+   "frame": "fx_heal"
+  },
+  "fx_frozen": {
+   "file": "atlas/fx.webp",
+   "frame": "fx_frozen"
+  },
+  "pk_ice": {
+   "file": "atlas/fx.webp",
+   "frame": "pk_ice"
+  },
+  "pk_cocoa": {
+   "file": "atlas/fx.webp",
+   "frame": "pk_cocoa"
+  },
+  "ui_wind": {
+   "file": "atlas/fx.webp",
+   "frame": "ui_wind"
+  },
+  "icon_ammo": {
+   "file": "atlas/fx.webp",
+   "frame": "icon_ammo"
+  },
+  "icon_crown": {
+   "file": "atlas/fx.webp",
+   "frame": "icon_crown"
+  },
+  "icon_duck": {
+   "file": "atlas/fx.webp",
+   "frame": "icon_duck"
+  },
+  "icon_flag": {
+   "file": "atlas/fx.webp",
+   "frame": "icon_flag"
+  },
+  "icon_heart": {
+   "file": "atlas/fx.webp",
+   "frame": "icon_heart"
+  },
+  "icon_pack": {
+   "file": "atlas/fx.webp",
+   "frame": "icon_pack"
+  },
+  "icon_sound_off": {
+   "file": "atlas/fx.webp",
+   "frame": "icon_sound_off"
+  },
+  "icon_sound_on": {
+   "file": "atlas/fx.webp",
+   "frame": "icon_sound_on"
+  },
+  "icon_star": {
+   "file": "atlas/fx.webp",
+   "frame": "icon_star"
+  },
+  "icon_wind": {
+   "file": "atlas/fx.webp",
+   "frame": "icon_wind"
+  },
+  "fx_frozen_boss": {
+   "file": "atlas/fx_boss.webp",
+   "frame": "fx_frozen_boss"
+  },
+  "bg_menu": {
+   "file": "img/bg_menu.webp",
+   "frame": null
+  },
+  "bg_arena": {
+   "file": "img/bg_arena.webp",
+   "frame": null
+  },
+  "bg_arena_mobile": {
+   "file": "img/bg_arena_mobile.webp",
+   "frame": null
+  },
+  "logo": {
+   "file": "img/logo.webp",
+   "frame": null
+  },
+  "ui_panel": {
+   "file": "img/ui_panel.webp",
+   "frame": null
+  },
+  "icon": {
+   "file": "img/icon.webp",
+   "frame": null
+  }
+ },
+ "audio": {
+  "music": {
+   "ogg": "audio/music.ogg",
+   "mp3": "audio/music.mp3",
+   "ogg_bytes": 317191,
+   "mp3_bytes": 301868,
+   "dur": 25.0995
+  },
+  "music_boss": {
+   "ogg": "audio/music_boss.ogg",
+   "mp3": "audio/music_boss.mp3",
+   "ogg_bytes": 283996,
+   "mp3_bytes": 280556,
+   "dur": 23.3257
+  },
+  "sting_win": {
+   "ogg": "audio/sting_win.ogg",
+   "mp3": "audio/sting_win.mp3",
+   "ogg_bytes": 57905,
+   "mp3_bytes": 55916,
+   "dur": 4.6
+  },
+  "sting_lose": {
+   "ogg": "audio/sting_lose.ogg",
+   "mp3": "audio/sting_lose.mp3",
+   "ogg_bytes": 38077,
+   "mp3_bytes": 32012,
+   "dur": 2.6
+  },
+  "amb_wind": {
+   "ogg": "audio/amb_wind.ogg",
+   "mp3": "audio/amb_wind.mp3",
+   "ogg_bytes": 81254,
+   "mp3_bytes": 116588,
+   "dur": 14.5
+  },
+  "_check": {
+   "music.ogg": 25.106,
+   "music.mp3": 25.128,
+   "music_boss.ogg": 23.332,
+   "music_boss.mp3": 23.352,
+   "amb_wind.ogg": 14.507,
+   "amb_wind.mp3": 14.544,
+   "sting_win.ogg": 4.606,
+   "sting_win.mp3": 4.632,
+   "sting_lose.ogg": 2.607,
+   "sting_lose.mp3": 2.64,
+   "sfx.ogg": 29.388,
+   "sfx.mp3": 29.424
+  },
+  "sfx_sprite": {
+   "ogg": "audio/sfx.ogg",
+   "mp3": "audio/sfx.mp3",
+   "ogg_bytes": 167589,
+   "mp3_bytes": 235628,
+   "map": {
+    "boss_enter": {
+     "start": 0.1,
+     "dur": 2.2
+    },
+    "boss_ko": {
+     "start": 2.5,
+     "dur": 2.4
+    },
+    "charge_tick": {
+     "start": 5.1,
+     "dur": 1.2
+    },
+    "freeze": {
+     "start": 6.5,
+     "dur": 0.9
+    },
+    "heal": {
+     "start": 7.6,
+     "dur": 1.0
+    },
+    "hit_1": {
+     "start": 8.8,
+     "dur": 0.3198
+    },
+    "hit_2": {
+     "start": 9.3198,
+     "dur": 0.32
+    },
+    "hit_3": {
+     "start": 9.8397,
+     "dur": 0.32
+    },
+    "ko": {
+     "start": 10.3597,
+     "dur": 0.9
+    },
+    "miss_poof_1": {
+     "start": 11.4597,
+     "dur": 0.45
+    },
+    "miss_poof_2": {
+     "start": 12.1097,
+     "dur": 0.45
+    },
+    "oof_blue_1": {
+     "start": 12.7597,
+     "dur": 0.32
+    },
+    "oof_blue_2": {
+     "start": 13.2798,
+     "dur": 0.35
+    },
+    "oof_red_1": {
+     "start": 13.8298,
+     "dur": 0.3201
+    },
+    "oof_red_2": {
+     "start": 14.3499,
+     "dur": 0.35
+    },
+    "pack_1": {
+     "start": 14.9,
+     "dur": 0.38
+    },
+    "pack_2": {
+     "start": 15.48,
+     "dur": 0.4291
+    },
+    "pickup": {
+     "start": 16.1091,
+     "dur": 0.6
+    },
+    "power_release": {
+     "start": 16.9091,
+     "dur": 0.7
+    },
+    "round_start": {
+     "start": 17.8091,
+     "dur": 1.7
+    },
+    "throw_1": {
+     "start": 19.7091,
+     "dur": 0.2977
+    },
+    "throw_2": {
+     "start": 20.2067,
+     "dur": 0.3257
+    },
+    "throw_3": {
+     "start": 20.7325,
+     "dur": 0.3565
+    },
+    "ui_tap": {
+     "start": 21.289,
+     "dur": 0.1
+    },
+    "wall_collapse": {
+     "start": 21.589,
+     "dur": 1.4197
+    },
+    "wall_crack_1": {
+     "start": 23.2087,
+     "dur": 0.229
+    },
+    "wall_crack_2": {
+     "start": 23.6378,
+     "dur": 0.2875
+    },
+    "wall_hit_1": {
+     "start": 24.1253,
+     "dur": 0.268
+    },
+    "wall_hit_2": {
+     "start": 24.5933,
+     "dur": 0.27
+    },
+    "wall_hit_3": {
+     "start": 25.0633,
+     "dur": 0.27
+    },
+    "wind_gust_1": {
+     "start": 25.5333,
+     "dur": 1.5397
+    },
+    "wind_gust_2": {
+     "start": 27.273,
+     "dur": 1.9089
+    }
+   },
+   "dur": 29.382
+  }
+ },
+ "log": [
+  "atlas kid_red: 20 frames, sheet {'w': 640, 'h': 192}, 44 KB",
+  "atlas boss_red: 15 frames, sheet {'w': 624, 'h': 245}, 46 KB",
+  "atlas kid_blue: 20 frames, sheet {'w': 576, 'h': 191}, 44 KB",
+  "atlas boss_blue: 15 frames, sheet {'w': 1152, 'h': 130}, 52 KB",
+  "atlas forts: 6 frames {'w': 630, 'h': 561} 70 KB",
+  "atlas fx+icons: 22 frames {'w': 304, 'h': 356} 37 KB",
+  "atlas props: 25 frames {'w': 1186, 'h': 1745} 10 KB json, 157 KB img",
+  "sprites done in 24.6s",
+  "bg bg_menu 1600x900 <- snowmercy/bg/snowmercy-menu-bg-2560x1440.png: webp 44KB avif 45KB jpg 70KB",
+  "bg bg_menu_phone 1400x646 <- web-pack/.menu_phone_crop.png: webp 22KB avif 22KB jpg 35KB",
+  "bg bg_arena 1776x960 <- snowmercy/bg/snowmercy-arena-topdown-2368x1280.png: webp 58KB avif 50KB jpg 79KB",
+  "bg bg_arena_mobile 1862x860 <- snowmercy/bg/snowmercy-arena-mobile-2532x1170.png: webp 43KB avif 36KB jpg 58KB",
+  "bg bg_arena_ground 1776x960 <- snowmercy/bg/snowmercy-arena-ground-2368x1280.png: webp 14KB avif 10KB jpg 24KB",
+  "bg bg_arena_ground_mobile 1862x860 <- snowmercy/bg/snowmercy-arena-ground-mobile-2532x1170.png: webp 11KB avif 7KB jpg 19KB",
+  "logo 946x397: webp 65KB avif 54KB (was logo.png 952 KB)",
+  "compat per-file webp: 105 files 588 KB",
+  "ui kit: 134 webp files 1272 KB (png: 3337 KB)",
+  "fonts: {'nunito-latin.woff2': 19260, 'fredoka-latin.woff2': 18128}",
+  "audio files: {'music': (317191, 301868), 'music_boss': (283996, 280556), 'sting_win': (57905, 55916), 'sting_lose': (38077, 32012), 'amb_wind': (81254, 116588), 'sfx_sprite': (167589, 235628)}",
+  "decoded durations: {'music.ogg': 25.106, 'music.mp3': 25.128, 'music_boss.ogg': 23.332, 'music_boss.mp3': 23.352, 'amb_wind.ogg': 14.507, 'amb_wind.mp3': 14.544, 'sting_win.ogg': 4.606, 'sting_win.mp3': 4.632, 'sting_lose.ogg': 2.607, 'sting_lose.mp3': 2.64, 'sfx.ogg': 29.388, 'sfx.mp3': 29.424}"
+ ]
+}
