@@ -1,0 +1,17 @@
+SNOWMERCY v2.3.2 SPEC (one change, tested on a patched copy of the live v2.3.1 bundle)
+
+1. LONGER-LASTING WALLS
+File: src/game/config.ts
+Change:  fortCrackAt: 6   ->  fortCrackAt: 11
+Change:  fortRubbleAt: 12 ->  fortRubbleAt: 22
+Leave powerFortDamage at 6 and everything else unchanged (damageFort, stage visuals, sounds, cover rule).
+Applies to both teams' walls.
+
+Why: under focused blue fire a wall went to rubble in about 17-23 s at level 3, which feels too fast.
+Measured on the patched bundle (3 kids in cover, level 3, 40 s, immortal reds):
+  v2.3.1 (6/12):  rubble at 16.9 / 22.6 / 23.5 s
+  patched (11/22): rubble at 30.5 / 33.9 / 28.9 s
+  Red hits taken while the wall stood: 0 in all runs (cover rule unchanged).
+
+Do not change anything else: no new features, no levels, no AI, aim, table, layout or audio changes.
+Check 1440x900, 844x390 and 390x844 for console errors.
