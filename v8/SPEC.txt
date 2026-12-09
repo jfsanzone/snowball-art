@@ -1,0 +1,30 @@
+SNOWMERCY v2.4 FIX SPEC (attached). Applies to v2.3.0 code. These exact edits were tested on a patched copy of the v2.3.0 bundle. Follow literally; change nothing else.
+
+=== 1. BLUE AIM ERROR (blues look like they never throw) ===
+In throwBall, for team blue with throwLateral m != 0 the code does  _ -= .447*m; d += .894*m  on the UNIT throw direction (dx,dy), and the ball path is x0 + dx*range*u, so the sideways error is multiplied by range (hundreds of px). Measured: 22 of 24 blue balls land off the stage. REPLACE with an offset of the drift vector (landing point moves by exactly m px, perpendicular to the throw):
+   const c = this.driftFor(team, range);  c.x -= 0.447*m;  c.y += 0.894*m;  e.throwLateral = 0;
+leave dx,dy as the plain direction. Every blue ball must land on the stage.
+
+=== 2. WALL COVER SIDE ===
+covered(x,y,team) currently tests the wall polygon at (x - anchor.x + i*s.x, y - anchor.y + i*s.y) for i=0..30 step 3 with s = unit throw direction of the ENEMY. That looks toward the lee, so kids behind the wall read "not covered" and get hit (49 hits in 60 s at level 5). It must look back toward the enemy: use  - i*s.x , - i*s.y . Covered = feet on the wall or up to 30 px on the side away from the enemy. Verified: with the fix kids at the lee side (e.g. 388,186) read covered, take 0 hits while the wall stands, and balls hit the wall (wallBlocks rises, crack at 6 chips, rubble at 12).
+
+=== 3. DRAW ORDER ===
+In draw(): kid depth key = inWall(kid.x,kid.y,kid.team) ? min(kid.y, fortSortY[team]-1) : kid.y, so a kid standing inside the wall polygon is drawn BEHIND the wall (head/shoulders peek over it), never on top.
+
+=== 4. BLUE MOVEMENT: COMMIT, HOLD, STRIKE (blues were copying the player) ===
+Cause: every 0.12 s each blue re-picked the in-line spot opposite the nearest/lowest-hp red, so when the player strafes, blues strafe the same way (measured correlation 0.74, one blue 1.00). Replace the non-boss branch after the dodge/ammo checks (the part that calls aimSpot, walks, and winds up) with this per-blue state machine, run once per aiTick:
+ e.plan = null | {k:"go"|"hold"|"strike", next, target, x, y, t, hold}
+ A) no plan: choose a HOLD spot: 40% (only while the blue wall is not rubble) a cover spot (random point near the blue wall with covered(x,y,"blue") true), else an open spot (random x 40-510, y 30-250, on the blue side, not covered, no red within 90 px). Reject a spot within 26 px of another blue's position or planned spot (no two blues share a spot). Try up to 40 times. Walk there: plan={k:"go",next:"hold"}.
+ B) k="go": when the blue has arrived (no destination left): k=next, t=0, hold = (next=="hold") ? 1.5+rand*2.5 s : 0.4+rand*0.4 s (reaction delay).
+ C) k="hold": t += aiTick. When t>=hold AND cooldown<=0: choose a target red: not-ko, prefer uncovered, and the red that the FEWEST other blues currently target (random among ties). Compute up to 16 random in-line STRIKE spots: r=110+rand*150, spot = target - (r, r/2) - windDrift(r)*K[level]; keep those on the stage, on the blue side, NOT covered, not within 26 px of another blue's spot; pick the nearest to the blue among the first 3 valid (fallback aimSpot). Walk there: plan={k:"strike",target:id}. This is the only moment the target position is used: no continuous tracking.
+ D) k="strike": after arrival + reaction delay (t>=hold) and cooldown<=0: aim at the target's CURRENT position (power = round((dist + jitter*18 - rangeBase)/rangePerPower), clamp 1..maxCharge; jitter table unchanged), throwLateral = (rand*2-1)*E[level], set plan=null and wind up/throw. The next think tick picks a new HOLD spot.
+Boss and dodge logic unchanged. Blues never throw from a covered spot (cover spots are hold-only), so they visibly step out.
+
+=== 5. ENEMY PRESSURE TABLES (replace) ===
+LATERAL error E per level (1..10): [40,40,40,40,130,120,110,100,92,90]. Throw cooldown base per level: [2.9,2.7,2.6,2.5,3.0,2.9,2.8,2.8,2.7,2.7] (+0..1.1 s random, unchanged). Power jitter and wind compensation tables unchanged. Measured, idle player, qa=1 (mortal): level 1 lost in 27-67 s (median ~38), level 5 median ~20 s, level 10 median ~18 s. Blues throw about 20-30 balls/min at level 1, all on the field.
+
+=== 6. HOW-TO AT 844x390 ===
+The sticky "Got it" row (.howto-sticky) has a transparent background, so tips scroll visibly behind the button and the first view shows a half-hidden tip under it. Give .howto-sticky a solid snow background (#F7F9FC) with a 10 px tall fade (linear-gradient(to top,#F7F9FC 70%,rgba(247,249,252,0))) above it, radius to match the card's inner corners; keep the scroll area padding-bottom = row height + 8. No border above the row.
+
+=== 7. QA HOOK ===
+Keep window.__snowballFight as is. Add to each blue entry: plan (k string) and target.
