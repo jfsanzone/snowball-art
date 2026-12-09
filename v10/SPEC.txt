@@ -42,7 +42,8 @@ Change ue to .../main/v10/. v10/geometry.json has the numbers below. New: red/bl
  d) Hide slots (3 per wall, nearest free slot is chosen when a kid ducks/hides; no two kids share one): red stand/duck [(-18.7,6.7),(0,3.8),(18.7,0.9)]; blue duck [(-18.7,-2.2),(0,-5.3),(18.7,-8.4)]. Replace Xa and hideSpot(team,kid) accordingly. Draw order unchanged: red kids at the wall draw over it (sort key anchor.y-30), blue kids under it (key anchor.y).
  e) Lane: before the decals draw a faint trampled-snow band: translate(261,180), rotate(-24deg), fillRect(-330,-31,660,62) with a vertical gradient rgba(120,150,205,0)->0.11->0 .
  f) The platform "Remix on Overskill" badge shows as a black circle bottom-left: add CSS .overskill-remix-badge{display:none!important}.
- g) Do NOT use the yellow Duck / heavy-outline pill images from branding ui/; keep the quiet CSS pair of items 3-4.
+ g) Red start spots xi = [(380,232),(405,240),(352,248)] (were (385,222),(412,236),(366,246)): the bigger wall would otherwise shield the starting kids; measured idle level 1 lost in 23-61 s (median ~38) as before.
+ h) Do NOT use the yellow Duck / heavy-outline pill images from branding ui/; keep the quiet CSS pair of items 3-4.
 
 === 8. QA HOOK ===
 Keep window.__snowballFight; add view (null or {x0,y0,x1,y1}).
